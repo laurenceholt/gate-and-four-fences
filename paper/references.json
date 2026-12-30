@@ -1,0 +1,94 @@
+{
+ "frey": [
+  "Frey, C. B. & Osborne, M. A. The future of employment: how susceptible are jobs to computerisation? <i>Technol. Forecast. Soc. Change</i> <b>114</b>, 254–280 (2017).",
+  "https://doi.org/10.1016/j.techfore.2016.08.019"
+ ],
+ "arntz": [
+  "Arntz, M., Gregory, T. & Zierahn, U. Revisiting the risk of automation. <i>Econ. Lett.</i> <b>159</b>, 157–160 (2017).",
+  "https://doi.org/10.1016/j.econlet.2017.07.001"
+ ],
+ "brynjolfsson": [
+  "Brynjolfsson, E., Mitchell, T. & Rock, D. What can machines learn and what does it mean for occupations and the economy? <i>AEA Pap. Proc.</i> <b>108</b>, 43–47 (2018).",
+  "https://doi.org/10.1257/pandp.20181019"
+ ],
+ "felten": [
+  "Felten, E., Raj, M. & Seamans, R. Occupational, industry, and geographic exposure to artificial intelligence: a novel dataset and its potential uses. <i>Strateg. Manag. J.</i> <b>42</b>, 2195–2217 (2021).",
+  "https://doi.org/10.1002/smj.3286"
+ ],
+ "eloundou": [
+  "Eloundou, T., Manning, S., Mishkin, P. & Rock, D. GPTs are GPTs: an early look at the labor market impact potential of large language models. arXiv:2303.10130 (2023).",
+  "https://arxiv.org/abs/2303.10130"
+ ],
+ "acemoglu": [
+  "Acemoglu, D. The simple macroeconomics of AI. <i>Econ. Policy</i> <b>40</b>, 13–58 (2025).",
+  "https://doi.org/10.1093/epolic/eiae042"
+ ],
+ "handa": [
+  "Handa, K. et al. Which economic tasks are performed with AI? Evidence from millions of Claude conversations. arXiv:2503.04761 (2025).",
+  "https://arxiv.org/abs/2503.04761"
+ ],
+ "tomlinson": [
+  "Tomlinson, K., Jaffe, S., Wang, W., Counts, S. & Suri, S. Working with AI: measuring the applicability of generative AI to occupations. arXiv:2507.07935 (2025).",
+  "https://arxiv.org/abs/2507.07935"
+ ],
+ "shao": [
+  "Shao, Y. et al. Future of work with AI agents: auditing automation and augmentation potential across the U.S. workforce. arXiv:2506.06576 (2025).",
+  "https://arxiv.org/abs/2506.06576"
+ ],
+ "friis": [
+  "Friis, S. & Riley, J. W. Performance or principle: resistance to artificial intelligence in the U.S. labor market. Harvard Business School Working Paper 26-017 (2025).",
+  "https://www.hbs.edu/ris/Publication%20Files/26-017_5411629b-87ca-463d-b7ab-534032419c6b.pdf"
+ ],
+ "mertens": [
+  "Mertens, M. et al. Crashing waves vs. rising tides: findings on AI automation from thousands of worker evaluations of labor market tasks. arXiv:2604.01363 (2026).",
+  "https://arxiv.org/abs/2604.01363"
+ ],
+ "contreras": [
+  "Contreras, M. J., Galindo, J., Gómez Llabrés, C. & Hidalgo Pérez, M. Delegate, augment, support: a nested task-level measure of generative-AI exposure. EsadeEcPol Working Paper (November 21, 2026). esade.edu/ecpol",
+  "https://www.esade.edu/ecpol/wp-content/uploads/2026/11/EsadeEcPol_WorkingPaper_delegate-augment-support_2026-11-21.pdf"
+ ],
+ "legateyang": [
+  "Legate-Yang, R. & Massenkoff, M. What work can robots do? Anthropic (September 30, 2026). anthropic.com/research/what-work-can-robots-do",
+  "https://www.anthropic.com/research/what-work-can-robots-do"
+ ],
+ "kwa": [
+  "Kwa, T. et al. Measuring AI ability to complete long software tasks. arXiv:2503.14499 (2025).",
+  "https://arxiv.org/abs/2503.14499"
+ ],
+ "grace": [
+  "Grace, K. et al. Thousands of AI authors on the future of AI. arXiv:2401.02843 (2024).",
+  "https://arxiv.org/abs/2401.02843"
+ ],
+ "onet": [
+  "US Department of Labor, Employment and Training Administration. O*NET 31.0 database (August 2026). onetcenter.org/db_releases.html",
+  "https://www.onetcenter.org/db_releases.html"
+ ],
+ "bls": [
+  "US Bureau of Labor Statistics. Occupational employment and wage statistics (May 2025). bls.gov/oes",
+  "https://www.bls.gov/oes/"
+ ],
+ "cohen": [
+  "Cohen, J. Weighted kappa: nominal scale agreement provision for scaled disagreement or partial credit. <i>Psychol. Bull.</i> <b>70</b>, 213–220 (1968).",
+  "https://doi.org/10.1037/h0026256"
+ ],
+ "autor": [
+  "Autor, D., Chin, C., Salomons, A. & Seegmiller, B. New frontiers: the origins and content of new work, 1940–2018. <i>Q. J. Econ.</i> <b>139</b>, 1399–1465 (2024).",
+  "https://doi.org/10.1093/qje/qjae008"
+ ],
+ "korinek": [
+  "Korinek, A. & Suh, D. Scenarios for the transition to AGI. NBER Working Paper 32255 (2024).",
+  "https://doi.org/10.3386/w32255"
+ ],
+ "restrepo": [
+  "Restrepo, P. We won't be missed: work and growth in the AGI world. NBER Working Paper 34423 (2025).",
+  "https://doi.org/10.3386/w34423"
+ ],
+ "imas": [
+  "Imas, A. What will be scarce? (April 14, 2026). aleximas.substack.com/p/what-will-be-scarce",
+  "https://aleximas.substack.com/p/what-will-be-scarce"
+ ],
+ "trammell": [
+  "Trammell, P. Is labor a luxury in the long run? (March 27, 2026). philiptrammell.substack.com/p/is-labor-a-luxury-in-the-long-run",
+  "https://philiptrammell.substack.com/p/is-labor-a-luxury-in-the-long-run"
+ ]
+}

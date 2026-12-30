@@ -1,0 +1,491 @@
+{
+ "figure 1": {
+  "all tasks": {
+   "2035": [
+    100.0,
+    97.98,
+    75.8,
+    74.66,
+    52.22,
+    50.25
+   ],
+   "2045": [
+    100.0,
+    98.04,
+    98.03,
+    97.88,
+    96.33,
+    94.7
+   ]
+  },
+  "T09274": {
+   "task": "Modify existing software to correct errors, adapt it to new hardware, or upgrade interfaces and improve performance.",
+   "job": "Software Developers",
+   "shown as": "Fix or improve software (software developer)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     92.5,
+     92.5,
+     92.5,
+     92.5
+    ],
+    "fable": 100.0,
+    "astra": 85.0
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "fable": 100.0,
+    "astra": 100.0
+   }
+  },
+  "T07898": {
+   "task": "Drive trucks with capacities greater than 13 tons, including tractor-trailer combinations, to transport and deliver products, livestock, or other materials.",
+   "job": "Heavy and Tractor-Trailer Truck Drivers",
+   "shown as": "Drive a heavy truck (truck driver)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     50.0,
+     50.0
+    ],
+    "fable": 50.0,
+    "astra": 50.0
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "fable": 100.0,
+    "astra": 100.0
+   }
+  },
+  "T03616": {
+   "task": "Steer aircraft along planned routes, using autopilot and flight management computers.",
+   "job": "Airline Pilots, Copilots, and Flight Engineers",
+   "shown as": "Steer an airliner on its route (airline pilot)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     15.0,
+     13.9
+    ],
+    "fable": 12.8,
+    "astra": 15.0
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "fable": 100.0,
+    "astra": 100.0
+   }
+  },
+  "T06245": {
+   "task": "Maintain or repair plumbing by replacing defective washers, replacing or mending broken pipes, or opening clogged drains.",
+   "job": "Plumbers, Pipefitters, and Steamfitters",
+   "shown as": "Repair plumbing (plumber)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     15.0,
+     15.0,
+     12.8,
+     12.8
+    ],
+    "fable": 12.8,
+    "astra": 12.8
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0
+    ],
+    "fable": 100.0,
+    "astra": 100.0
+   }
+  },
+  "T08269": {
+   "task": "Cut, trim and shape hair or hairpieces, based on customers' instructions, hair type, and facial features, using clippers, scissors, trimmers and razors.",
+   "job": "Hairdressers, Hairstylists, and Cosmetologists",
+   "shown as": "Cut hair (hairdresser)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fable": 0.0,
+    "astra": 0.0
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     85.0
+    ],
+    "fable": 85.0,
+    "astra": 85.0
+   }
+  },
+  "U169": {
+   "task": "Represent clients in court or before government agencies.",
+   "job": "Lawyers",
+   "shown as": "Represent a client in court (lawyer)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     85.0,
+     72.2,
+     10.8,
+     5.4
+    ],
+    "fable": 5.4,
+    "astra": 5.4
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     85.0
+    ],
+    "fable": 85.0,
+    "astra": 85.0
+   }
+  },
+  "T04892": {
+   "task": "Order, perform, and interpret tests and analyze records, reports, and examination information to diagnose patients' condition.",
+   "job": "Family Medicine Physicians",
+   "shown as": "Diagnose a patient (family doctor)",
+   "2035": {
+    "average": [
+     100.0,
+     100.0,
+     85.0,
+     72.2,
+     10.8,
+     9.2
+    ],
+    "fable": 9.2,
+    "astra": 9.2
+   },
+   "2045": {
+    "average": [
+     100.0,
+     100.0,
+     100.0,
+     100.0,
+     85.0,
+     72.2
+    ],
+    "fable": 72.2,
+    "astra": 72.2
+   }
+  },
+  "U081": {
+   "task": "Instruct students individually and in groups, using teaching methods such as lectures, discussions, and demonstrations.",
+   "job": "Elementary School Teachers, Except Special Education",
+   "shown as": "Teach pupils, singly and in groups (elementary school teacher)",
+   "2035": {
+    "average": [
+     100.0,
+     85.0,
+     85.0,
+     72.2,
+     10.8,
+     7.3
+    ],
+    "fable": 9.2,
+    "astra": 5.4
+   },
+   "2045": {
+    "average": [
+     100.0,
+     85.0,
+     85.0,
+     85.0,
+     78.6,
+     66.8
+    ],
+    "fable": 61.4,
+    "astra": 72.2
+   }
+  },
+  "T01900": {
+   "task": "Counsel clients or patients, individually or in group sessions, to assist in overcoming dependencies, adjusting to life, or making changes.",
+   "job": "Mental Health Counselors",
+   "shown as": "Counsel a client (mental health counselor)",
+   "2035": {
+    "average": [
+     100.0,
+     92.5,
+     92.5,
+     78.6,
+     11.8,
+     7.8
+    ],
+    "fable": 9.2,
+    "astra": 6.4
+   },
+   "2045": {
+    "average": [
+     100.0,
+     92.5,
+     92.5,
+     78.6,
+     66.8,
+     56.8
+    ],
+    "fable": 52.2,
+    "astra": 61.4
+   }
+  },
+  "T09904": {
+   "task": "Support children's emotional and social development, encouraging understanding of others and positive self-concepts.",
+   "job": "Childcare Workers",
+   "shown as": "Support a child's emotional growth (childcare worker)",
+   "2035": {
+    "average": [
+     100.0,
+     50.0,
+     37.5,
+     31.9,
+     4.8,
+     2.9
+    ],
+    "fable": 2.7,
+    "astra": 3.2
+   },
+   "2045": {
+    "average": [
+     100.0,
+     50.0,
+     50.0,
+     42.5,
+     42.5,
+     36.1
+    ],
+    "fable": 36.1,
+    "astra": 36.1
+   }
+  },
+  "T01086": {
+   "task": "Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings.",
+   "job": "Musicians and Singers",
+   "shown as": "Perform for a live audience (musician or singer)",
+   "2035": {
+    "average": [
+     100.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fable": 0.0,
+    "astra": 0.0
+   },
+   "2045": {
+    "average": [
+     100.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "fable": 0.0,
+    "astra": 0.0
+   }
+  }
+ },
+ "figure 2": {
+  "Athletes": {
+   "role": "Playing sport and games",
+   "jobs": [
+    "Athletes and Sports Competitors"
+   ],
+   "tasks": 5,
+   "people keep": 72.0
+  },
+  "Coaches": {
+   "role": "Playing sport and games",
+   "jobs": [
+    "Coaches and Scouts"
+   ],
+   "tasks": 16,
+   "people keep": 23.0
+  },
+  "Dancers": {
+   "role": "Performing and directing live shows",
+   "jobs": [
+    "Dancers"
+   ],
+   "tasks": 6,
+   "people keep": 90.8
+  },
+  "Musicians and singers": {
+   "role": "Performing and directing live shows",
+   "jobs": [
+    "Musicians and Singers"
+   ],
+   "tasks": 8,
+   "people keep": 74.7
+  },
+  "Actors": {
+   "role": "Performing and directing live shows",
+   "jobs": [
+    "Actors"
+   ],
+   "tasks": 9,
+   "people keep": 64.6
+  },
+  "Clergy": {
+   "role": "Leading worship and ceremonies",
+   "jobs": [
+    "Clergy"
+   ],
+   "tasks": 21,
+   "people keep": 63.1
+  },
+  "Craft artists": {
+   "role": "Making art and craft of one's own",
+   "jobs": [
+    "Craft Artists"
+   ],
+   "tasks": 14,
+   "people keep": 46.4
+  },
+  "Creative writers": {
+   "role": "Making art and craft of one's own",
+   "jobs": [
+    "Poets, Lyricists and Creative Writers"
+   ],
+   "tasks": 10,
+   "people keep": 41.5
+  },
+  "Fine artists": {
+   "role": "Making art and craft of one's own",
+   "jobs": [
+    "Fine Artists, Including Painters, Sculptors, and Illustrators"
+   ],
+   "tasks": 6,
+   "people keep": 36.9
+  },
+  "Special education teachers": {
+   "role": "Raising the young, teaching, and coaching",
+   "jobs": [
+    "Special Education Teachers, Middle School",
+    "Special Education Teachers, Secondary School",
+    "Special Education Teachers, Preschool",
+    "Special Education Teachers, Kindergarten",
+    "Special Education Teachers, Elementary School"
+   ],
+   "tasks": 156,
+   "people keep": 26.9
+  },
+  "Nannies": {
+   "role": "Raising the young, teaching, and coaching",
+   "jobs": [
+    "Nannies"
+   ],
+   "tasks": 18,
+   "people keep": 24.6
+  },
+  "Elementary school teachers": {
+   "role": "Raising the young, teaching, and coaching",
+   "jobs": [
+    "Elementary School Teachers, Except Special Education"
+   ],
+   "tasks": 35,
+   "people keep": 18.6
+  },
+  "Mental health counselors": {
+   "role": "Caring for the old, the sick, and the troubled",
+   "jobs": [
+    "Mental Health Counselors"
+   ],
+   "tasks": 26,
+   "people keep": 22.4
+  },
+  "Family doctors": {
+   "role": "Caring for the old, the sick, and the troubled",
+   "jobs": [
+    "Family Medicine Physicians"
+   ],
+   "tasks": 11,
+   "people keep": 21.9
+  },
+  "Registered nurses": {
+   "role": "Caring for the old, the sick, and the troubled",
+   "jobs": [
+    "Registered Nurses"
+   ],
+   "tasks": 15,
+   "people keep": 18.0
+  },
+  "Home health aides": {
+   "role": "Caring for the old, the sick, and the troubled",
+   "jobs": [
+    "Home Health Aides"
+   ],
+   "tasks": 12,
+   "people keep": 16.1
+  },
+  "Judges": {
+   "role": "Governing, justice, and community",
+   "jobs": [
+    "Judges, Magistrate Judges, and Magistrates"
+   ],
+   "tasks": 15,
+   "people keep": 13.9
+  },
+  "Chief executives": {
+   "role": "Governing, justice, and community",
+   "jobs": [
+    "Chief Executives"
+   ],
+   "tasks": 20,
+   "people keep": 11.8
+  }
+ }
+}

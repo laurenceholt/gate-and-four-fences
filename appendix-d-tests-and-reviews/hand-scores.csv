@@ -1,0 +1,81 @@
+round,order,run,id,onet_soc,occupation,onet_task_id,task,author_gate,author_gap,author_trust,author_friction,author_price,fable_gate,fable_gap,fable_trust,fable_friction,fable_price,opus_gate,opus_gap,opus_trust,opus_friction,opus_price
+1,1,2,T1004,13-1199.06,Online Merchants,15718,Fill customer orders by packaging sold items and documentation for direct shipping or by transferring orders to manufacturers or third-party distributors.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+1,2,2,T0747,51-9083.00,Ophthalmic Laboratory Technicians,10535,"Examine prescriptions, work orders, or broken or used eyeglasses to determine specifications for lenses, contact lenses, or other optical elements.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,3,2,T0586,29-2035.00,Magnetic Resonance Imaging Technologists,23975,"Comfort patients during exams, or request sedatives or other medication from physicians for patients with anxiety or claustrophobia.",2,1,0,1,2,2,0,0,1,2,3,0,0,1,0
+1,4,2,T0746,39-4021.00,Funeral Attendants,4519,"Clean and drive funeral vehicles, such as cars or hearses, in funeral processions.",0,0,0,0,0,2,0,0,0,1,1,0,0,0,2
+1,5,2,T0065,49-9044.00,Millwrights,3054,"Level bedplate and establish centerline, using straightedge, levels, and transit.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,6,2,T0945,23-1021.00,"Administrative Law Judges, Adjudicators, and Hearing Officers",21181,Schedule hearings.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,7,2,T0650,29-1229.05,Preventive Medicine Physicians,17223,"Design, implement, or evaluate health service delivery systems to improve the health of targeted populations.",0,0,0,0,0,0,0,0,1,0,0,0,1,1,0
+1,8,2,T0016,47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",13545,"Measure and cut insulation for covering surfaces, using tape measures, handsaws, power saws, knives, or scissors.",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+1,9,2,T1046,25-2022.00,"Middle School Teachers, Except Special and Career/Technical Education",6575,"Instruct through lectures, discussions, and demonstrations in one or more subjects, such as English, mathematics, or social studies.",0,0,0,1,2,2,0,1,2,1,2,0,1,2,1
+1,10,2,T0647,43-4031.00,"Court, Municipal, and License Clerks",23270,"Question applicants to obtain required information, such as name, address, or age, and record data on prescribed forms.",0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+1,11,2,T0266,53-2031.00,Flight Attendants,9643,"Determine special assistance needs of passengers, such as small children, the elderly, or persons with disabilities.",0,0,0,0,1,1,0,0,2,1,2,0,1,2,0
+1,12,2,T0469,25-2023.00,"Career/Technical Education Teachers, Middle School",6628,"Provide students with disabilities with assistive devices, supportive technology, and assistance accessing facilities, such as restrooms.",0,0,0,1,0,1,0,0,1,0,1,0,1,1,0
+1,13,2,T0553,39-3011.00,Gambling Dealers,4456,"Receive, verify, and record patrons' cash wagers.",0,0,0,0,0,1,0,0,0,1,1,0,0,1,1
+1,14,2,T0576,39-9032.00,Recreation Workers,2393,"Direct special activities or events, such as aquatics, gymnastics, or performing arts.",2,0,1,0,1,2,0,1,1,2,2,0,1,1,1
+1,15,2,T0126,25-1126.00,"Philosophy and Religion Teachers, Postsecondary",6397,Act as advisers to student organizations.,2,0,1,0,0,3,0,0,1,1,3,0,0,2,1
+1,16,2,T0857,51-4035.00,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",14005,"Move controls to set cutting specifications, to position cutting tools and workpieces in relation to each other, and to start machines.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,17,2,T0877,17-2051.02,Water/Wastewater Engineers,16335,"Oversee the construction of decentralized or on-site wastewater treatment systems, including reclaimed water facilities.",0,0,1,0,0,0,0,0,2,0,0,0,1,2,0
+1,18,2,T0637,11-9141.00,"Property, Real Estate, and Community Association Managers",7236,Act as liaisons between on-site managers or tenants and owners.,0,0,0,0,0,1,0,0,0,1,1,0,1,0,1
+1,19,2,T1088,13-1041.01,Environmental Compliance Inspectors,10832,Interview individuals to determine the nature of suspected violations and to obtain evidence of violations.,0,0,0,0,0,0,0,1,2,0,0,0,1,2,0
+1,20,2,T1135,25-2022.00,"Middle School Teachers, Except Special and Career/Technical Education",6574,Adapt teaching methods and instructional materials to meet students' varying needs and interests.,0,0,0,0,0,1,0,0,1,1,1,0,1,1,0
+1,21,2,T0876,25-2058.00,"Special Education Teachers, Secondary School",6801,Coordinate placement of students with special needs into mainstream classes.,0,0,1,1,0,1,0,1,2,1,2,0,1,2,1
+1,22,2,T0043,21-1022.00,Healthcare Social Workers,268,Supervise and direct other workers providing services to clients or patients.,0,0,1,1,0,4,0,0,0,0,1,0,0,2,0
+1,23,2,T0538,13-2099.01,Financial Quantitative Analysts,15988,Produce written summary reports of financial research results.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,24,2,T0584,21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",5624,"Plan and conduct orientation programs and group conferences to promote the adjustment of individuals to new life experiences, such as starting college.",0,0,0,0,1,2,0,0,1,2,2,0,0,0,1
+1,25,2,T0994,25-2059.01,Adapted Physical Education Specialists,17013,Assist in screening or placement of students in adapted physical education programs.,0,0,1,1,0,0,0,1,2,0,0,0,1,2,0
+1,26,2,T0512,47-2081.00,Drywall and Ceiling Tile Installers,13527,"Apply or mount acoustical tile or blocks, strips, or sheets of shock-absorbing materials to ceilings or walls of buildings to reduce reflection of sound or to decorate rooms.",0,0,0,0,1,0,0,0,1,0,0,0,0,0,0
+1,27,2,T0514,29-1291.00,Acupuncturists,17360,"Consider Western medical procedures in health assessment, health care team communication, and care referrals.",1,0,1,0,1,1,0,0,2,1,1,0,1,1,1
+1,28,2,T0355,51-4041.00,Machinists,20296,Diagnose machine tool malfunctions to determine need for adjustments or repairs.,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+1,29,2,T0569,13-1041.08,Customs Brokers,15926,Post bonds for the products being imported or assist clients in obtaining bonds.,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+1,30,2,T0528,25-1065.00,"Political Science Teachers, Postsecondary",6049,Act as advisers to student organizations.,2,0,1,0,0,3,0,0,1,1,2,0,0,1,1
+1,31,2,T0278,15-1254.00,Web Developers,14702,Analyze user needs to determine technical requirements.,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0
+1,32,2,T0847,11-2032.00,Public Relations Managers,21226,"Assign, supervise, and review the activities of public relations staff.",0,0,0,0,0,1,0,0,1,0,1,0,0,0,0
+1,33,2,T0101,17-2072.01,Radio Frequency Identification Device Specialists,16367,Define and compare possible radio frequency identification device (RFID) solutions to inform selection for specific projects.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,34,2,T0409,27-2022.00,Coaches and Scouts,20109,"Provide training direction, encouragement, motivation, and nutritional advice to prepare athletes for games, competitive events, or tours.",1,0,1,0,1,2,0,0,1,2,3,0,0,0,1
+1,35,2,T1141,29-1291.00,Acupuncturists,17371,"Treat medical conditions, using techniques such as acupressure, shiatsu, or tuina.",1,0,1,0,1,2,0,1,1,2,2,0,1,0,2
+1,36,2,T0301,21-1014.00,Mental Health Counselors,1593,Guide clients in the development of skills or strategies for dealing with their problems.,2,0,0,1,1,2,0,0,1,2,2,0,1,2,1
+1,37,2,T0783,17-3025.00,Environmental Engineering Technologists and Technicians,3649,"Inspect facilities to monitor compliance with regulations governing substances, such as asbestos, lead, or wastewater.",0,0,0,0,0,0,0,0,1,0,0,0,1,2,0
+1,38,2,T0572,37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,9526,"Confer with staff to resolve performance and personnel problems, and to discuss company policies.",0,0,0,0,0,2,0,0,1,1,2,0,1,1,0
+1,39,2,T0871,39-6012.00,Concierges,4534,"Carry out unusual requests, such as searching for hard-to-find items or arranging for exotic services, such as hot-air balloon rides.",0,0,0,0,0,1,0,0,0,2,1,0,0,0,2
+1,40,2,T0982,53-2021.00,Air Traffic Controllers,12747,Organize flight plans or traffic management plans to prepare for planes about to enter assigned airspace.,0,0,0,0,0,0,0,0,1,0,0,0,1,2,0
+1,41,2,T0530,25-3021.00,Self-Enrichment Teachers,8683,"Prepare and administer written, oral, and performance tests, and issue grades in accordance with performance.",1,0,0,1,1,1,0,0,0,1,1,0,1,0,1
+1,42,2,T0687,27-4021.00,Photographers,9347,"Determine desired images and picture composition, selecting and adjusting subjects, equipment, and lighting to achieve desired effects.",2,0,0,0,1,1,0,0,0,1,2,0,0,0,1
+1,43,2,T0801,31-2021.00,Physical Therapist Assistants,2023,"Perform postural drainage, percussions, or vibrations or teach deep breathing exercises to treat respiratory conditions.",0,0,0,0,0,1,0,0,1,1,1,0,1,1,1
+1,44,2,T0921,19-4043.00,"Geological Technicians, Except Hydrologic Technicians",22272,"Assemble, maintain, or distribute information for library or record systems.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,45,2,T0941,51-9123.00,"Painting, Coating, and Decorating Workers",12529,"Clean and maintain tools and equipment, using solvents, brushes, and rags.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+1,46,2,T0643,25-9043.00,"Teaching Assistants, Special Education",22511,"Teach socially acceptable behavior, employing techniques such as behavior modification or positive reinforcement.",1,0,1,1,1,2,0,1,1,2,3,0,1,1,1
+1,47,2,T0853,11-3031.03,Investment Fund Managers,15673,Develop or direct development of offering documents or marketing materials.,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+1,48,2,T1117,23-2011.00,Paralegals and Legal Assistants,18493,Meet with clients and other professionals to discuss details of cases.,0,0,0,0,0,1,0,0,1,1,1,0,1,0,1
+1,49,2,T0614,19-3033.00,Clinical and Counseling Psychologists,22175,Advise clients on how they could be helped by counseling.,1,0,1,1,1,2,0,1,1,1,2,0,1,1,0
+1,50,2,T0214,13-2022.00,Appraisers of Personal and Business Property,21539,Forecast the value of property.,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+2,1,3,T0778,25-1125.00,"History Teachers, Postsecondary",6360,"Initiate, facilitate, and moderate classroom discussions.",0,0,0,0,1,2,0,0,0,1,2,0,0,1,2
+2,2,3,T0387,43-9031.00,Desktop Publishers,2828,"Enter data, such as coordinates of images and color specifications, into system to retouch and make color corrections.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,3,3,T0722,25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",6267,"Initiate, facilitate, and moderate classroom discussions.",1,0,0,0,2,2,0,0,0,2,2,0,0,0,2
+2,4,3,T0462,15-2021.00,Mathematicians,7371,Develop mathematical or statistical models of phenomena to be used for analysis or for computational simulation.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,5,3,T0810,15-2041.00,Statisticians,20194,"Present statistical and nonstatistical results, using charts, bullets, and graphs, in meetings or conferences to audiences such as clients, peers, and students.",0,0,0,0,1,1,0,0,0,1,1,0,0,0,1
+2,6,3,T0704,21-1022.00,Healthcare Social Workers,261,"Counsel clients and patients in individual and group sessions to help them overcome dependencies, recover from illness, and adjust to life.",1,0,0,1,1,1,0,1,1,2,1,0,0,1,2
+2,7,3,T0885,49-9011.00,Mechanical Door Repairers,8390,Collect payment upon job completion.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,8,3,T0716,53-5031.00,Ship Engineers,14553,"Monitor engine, machinery, or equipment indicators when vessels are underway, and report abnormalities to appropriate shipboard staff.",0,0,0,0,0,0,0,0,1,0,0,0,0,0,0
+2,9,3,T0721,29-2053.00,Psychiatric Technicians,6948,"Encourage patients to develop work skills and to participate in social, recreational, or other therapeutic activities that enhance interpersonal skills or develop social relationships.",1,0,0,0,1,2,0,0,1,2,2,0,0,1,1
+2,10,3,T0083,13-1151.00,Training and Development Specialists,94,"Present information with a variety of instructional techniques or formats, such as role playing, simulations, team exercises, group discussions, videos, or lectures.",0,0,0,0,1,1,0,0,0,1,1,0,0,0,1
+2,11,3,T0017,49-3051.00,Motorboat Mechanics and Service Technicians,13768,"Set starter locks and align and repair steering or throttle controls, using gauges, screwdrivers, or wrenches.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,12,3,T0705,25-2059.01,Adapted Physical Education Specialists,17005,Provide students positive feedback to encourage them and help them develop an appreciation for physical education.,2,0,1,0,1,2,0,0,1,2,2,0,0,1,2
+2,13,3,T1083,35-9011.00,Dining Room and Cafeteria Attendants and Bartender Helpers,23929,Greet and seat customers.,1,0,0,0,1,0,0,0,0,2,0,0,0,0,2
+2,14,3,T0843,47-2031.00,Carpenters,23453,"Perform minor plumbing, welding, or concrete mixing work.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,15,3,T0179,29-1213.00,Dermatologists,17085,Recommend diagnostic tests based on patients' histories and physical examination findings.,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0
+2,16,3,T0084,13-1041.06,Coroners,8921,Interview persons present at death scenes to obtain information useful in determining the manner of death.,0,0,0,1,0,0,0,0,1,0,0,0,0,1,1
+2,17,3,T1075,29-2099.05,Ophthalmic Medical Technologists,19259,Administer topical ophthalmic or oral medications.,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0
+2,18,3,T0990,11-3111.00,Compensation and Benefits Managers,3271,Identify and implement benefits to increase the quality of life for employees by working with brokers and researching benefits issues.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,19,3,T1042,53-2031.00,Flight Attendants,9642,"Prepare passengers and aircraft for landing, following procedures.",0,0,0,0,0,0,0,0,1,1,0,0,0,1,1
+2,20,3,T0663,13-1161.00,Market Research Analysts and Marketing Specialists,5445,Direct trained survey interviewers.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,21,3,T0567,25-3011.00,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",6838,Prepare and implement remedial programs for students requiring extra help.,1,0,0,1,1,1,0,0,0,1,0,0,0,0,1
+2,22,3,T0239,31-1132.00,Orderlies,19359,"Respond to emergency situations, such as emergency medical calls, security calls, or fire alarms.",1,0,0,1,1,0,0,0,1,0,0,0,0,0,0
+2,23,3,T0536,29-2056.00,Veterinary Technologists and Technicians,18550,Monitor medical supplies and place orders when inventory is low.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,24,3,T0686,21-1091.00,Health Education Specialists,9228,Develop and maintain health education libraries to provide resources for staff and community agencies.,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,25,3,T0513,33-3051.00,Police and Sheriff's Patrol Officers,23067,Investigate traffic accidents and other accidents to determine causes and to determine if a crime has been committed.,0,0,0,1,0,0,0,0,1,0,0,0,0,1,0
+2,26,3,T0067,27-4012.00,Broadcast Technicians,4009,"Monitor strength, clarity, and reliability of incoming and outgoing signals, and adjust equipment as necessary to maintain quality broadcasts.",0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+2,27,3,T1050,39-3011.00,Gambling Dealers,4449,Check to ensure that all players have placed bets before play begins.,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1
+2,28,3,T0103,27-2012.00,Producers and Directors,22516,"Communicate to actors the approach, characterization, and movement needed for each scene in such a way that rehearsals and takes are minimized.",3,2,0,0,0,1,0,0,0,2,2,0,0,0,1
+2,29,3,T0491,19-1029.04,Biologists,180,Represent employer in a technical capacity at conferences.,0,0,0,0,0,2,0,0,0,1,2,0,0,0,1
+2,30,3,T0155,33-1012.00,First-Line Supervisors of Police and Detectives,576,"Cooperate with court personnel and officials from other law enforcement agencies and testify in court, as necessary.",1,0,0,0,0,1,0,0,1,0,1,0,0,1,0

@@ -1,0 +1,36 @@
+You are scoring work tasks for a research study of which work people will still do once machines can do most work. Each task below comes from an official list of the tasks that make up a job in the United States, and is shown with its job title. Score every task on the five measures defined here. Rely on these definitions and tests and on what you know about the work. You have no tools and need none.
+
+THE SETTING: THE LONG RUN
+Score for the long run: about 2045 and after. Suppose that by then AI can do any thinking work a capable person can, that robots can do nearly all the physical work a person can, and that machine work costs far less than a wage. Suppose this has been so for years, so there is plenty of evidence about how well machines do each kind of work. Take each task as written and suppose it still needs doing. Do not judge whether there will be more or less of it.
+
+THE BUYER
+First name the buyer: whoever the task is done for and who would choose between a person and a machine to do it (for example a customer, a client, an employer or the public). A few words are enough.
+
+THE GATE (0 to 4)
+The gate asks whether the buyer wants a person, or just the job done. A person is the point when a machine could not supply what the buyer wants at all, because what is wanted is a person doing it or a person being there. Test: imagine a machine that does this task perfectly, is known to, is allowed to and costs nothing. If the buyer would still want a person, a person is the point. Time does not wear the gate away.
+Many tasks split by occasion: on some occasions the buyer wants a person, on others just the job done. Score the share of occasions on which a person is the point.
+
+THE FOUR FENCES (each 0 to 4)
+The fences apply to the rest of the work: the occasions on which the buyer just wants the job done. Each fence is a reason why people might still do that work. Score each fence on its own, as if it were the only one: the share of that work it would still keep for people in the long run. If the gate is 4, score every fence 0.
+
+1. Capability gap. Machines cannot do the work as well as a capable person, or cannot do it for less than a person costs. Given the setting, score 0 unless you can name a specific reason why this task would still be beyond machines, or dearer by machine, in the long run.
+
+2. Trust. Buyers believe a person does the work better, more safely or more fairly, although the machine is in fact as good. Trust is a belief about results, so evidence wears it away. Score only the belief that would outlast years of evidence.
+
+3. Friction. Something other than the buyer's wishes keeps a person in the work. It has two parts. Rules: a law, a license, a contract, a liability rule or a labor agreement requires a person. Inertia: the employer would have to reorganize to use machines, and no rival and no budget forces it to. Rules can be rewritten and laggards outcompeted, so score only what would still hold in the long run.
+
+4. The human at a price. Buyers who know the machine is as good, and are free to choose it, still prefer a person and pay the extra that a person costs. Unlike the gate, this preference has a price: a machine that is better or cheaper by enough wins the sale. Score the share of the work for which buyers would go on paying for a person in the long run. If buyers would instead pay extra to have no person involved (for privacy, say, or to avoid being judged), set "price_backwards" to true and score price 0.
+
+TELLING THEM APART
+Trust or taste? Ask whether the buyer would mind a secret swap. Suppose a machine secretly did the work and the result was identical. If the buyer would not feel cheated on finding out, any preference for a person was trust. If the buyer would feel cheated, it is taste, which means the price fence or the gate.
+Price or gate? Ask whether any offer would change the buyer's mind. If a much better or much cheaper machine would win the buyer over, it is the price fence. If nothing would, because a machine doing it would not be what the buyer wants, it is the gate.
+A person kept to answer for the result? Ask why. If a rule requires it, that is friction. If people believe a person will be fairer or safer, that is trust. If the buyer wants a person as such, that is the gate or the price fence.
+
+THE SCALE
+0 = none. 1 = a slice (under a quarter). 2 = a good part (a quarter to two-thirds). 3 = most (over two-thirds, but not all). 4 = all.
+Score what you could defend to a skeptic. Do not hedge: give 0 where you see no real reason for a person, and give a high score where the reason is strong.
+
+OUTPUT
+Return only a JSON array, with no other text and no code fence. One object for each task, in the order given, with exactly these keys:
+{"id": "T0000", "buyer": "", "gate": 0, "gate_why": "", "gap": 0, "gap_why": "", "trust": 0, "trust_why": "", "friction": 0, "friction_why": "", "price": 0, "price_backwards": false, "price_why": ""}
+Scores are whole numbers from 0 to 4. Give a reason of at most 20 words for every score above 0 and for price_backwards; leave the reason empty for a score of 0.

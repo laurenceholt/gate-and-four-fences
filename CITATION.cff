@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use the method, the scores, or the code, please cite the paper."
+title: "A gate and four fences: which work people keep once machines can do it"
+type: dataset
+authors:
+  - family-names: Holt
+    given-names: Laurence
+date-released: "2026-12-30"
+repository-code: "https://github.com/laurenceholt/gate-and-four-fences"
+# This license is for the text, the data, and the figures. The programs are under the MIT license. LICENSE.md gives the terms.
+license: CC-BY-4.0
+keywords:
+  - artificial intelligence
+  - automation
+  - future of work
+  - O*NET
