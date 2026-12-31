@@ -21,7 +21,6 @@ Run without changes, they write the same files that are here.
 
 - **A score.** Edit a level in `appendix-c-scores/scores.csv` and run the programs above. `python3 derive.py --restore` puts back the levels that the models gave.
 - **The value of a level.** Edit `KEEP` in `core.py`.
-- **The assumption about inertia in 2045.** Edit the function `levels` in `core.py`.
 - **A role.** Edit the column `role` in `appendix-c-scores/kinds-of-work.csv`.
 
 `check_paper.py` then lists each statement in the paper that no longer holds.
@@ -36,7 +35,7 @@ python3 score.py 2035 --batch 1          # the same tasks for 2035
 python3 score.py 2045 --tasks mine.csv   # tasks from another file
 ```
 
-A file of new tasks needs the columns `id`, `occupation`, and `task`. Its requests use the rules in `appendix-b-scoring-rules/for-reuse`.
+A file of new tasks needs the columns `id`, `occupation`, and `task`.
 
 With `--send` it puts the requests to a model and saves the replies. **Sending costs money or counts against a plan.** Scoring the whole catalog takes 1,126 requests a model.
 

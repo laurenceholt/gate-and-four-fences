@@ -12,16 +12,19 @@ The paper is here as a [PDF](paper/paper.pdf) and as a [plain page](paper/paper.
 |---|---|---|
 | What defines the date | Machines can do nearly all screen-based cognitive work | Machines can do all physical work as well |
 | The year we assume | 2035 | 2045 |
+| What we assume about machines | On a screen they do better than capable people wherever results can be measured, at a small fraction of a wage. Robots work reliably in factories and warehouses, vehicles drive themselves on public roads, and robots elsewhere are at an early stage. | They have been able to do all work for some years, far better than people wherever results can be measured, and at a small fraction of a wage. |
 | What we assume about trust, rules, and organizations | The record of machines at work is short, today's rules are largely in force, and many organizations have still to change. | Trust keeps work for people only where results are hard to measure. Few rules still require a person, chiefly in health care and special education. Slowness to change alone keeps no work for people. |
-| Share of the work in the average task that passes to machines | 50% | 95% |
-| Share of the work in the average US employee's job that passes to machines | 50% | 96% |
+| Share of the work in the average task that passes to machines | 51% | 95% |
+| Share of the work in the average US job that passes to machines | 50% | 96% |
 | What holds most of the rest for people | The capability gap and friction | The gate, price, and friction |
+
+Seven roles stand out at the second date: playing sport; performing; leading worship; making art and craft; raising the young, teaching, and coaching; caring for others; and taking part in governing and community life. People keep about 16% of the work in the average task of these roles, and 2% elsewhere. Each of the seven stays above the other kinds of work, taken together, in all the tests that [Appendix C](appendix-c-scores/README.md#the-seven-roles) puts them to.
 
 The years are assumptions, and either may be wrong. A reader who expects a milestone in another year can move the date and keep the share, if the same assumptions hold.
 
-The shares also depend on how the scores are counted. A score of none counts as zero, although it can mean anything up to about a twentieth of the work. If each score of none kept 1% of the work for people, machines would take 90% at the second date in place of 95%. [Appendix C](appendix-c-scores/README.md#how-far-the-results-depend-on-the-choices-made) gives this test and others.
+The shares also depend on how the scores are counted. A score of none counts as zero, although it can mean anything up to about a twentieth of the work. If each score of none kept 1% of the work for people, machines would take 91% at the second date in place of 95%. [Appendix C](appendix-c-scores/README.md#how-far-the-results-depend-on-the-choices-made) gives this test and others.
 
-The two rows of shares differ in what they count. The first counts every task once, however many people do it. The second averages the tasks in each occupation and then weights the occupations by their numbers of US employees in May 2025. [Appendix C](appendix-c-scores/README.md#employment) describes the figures.
+The two rows of shares differ in what they count. The first counts every task once, however long it takes and however many people do it. The second averages the tasks in each occupation and then weights the occupations by US employment in May 2025. If the tasks were also weighted by the time that each takes, as Claude has estimated it, the second row would read 48 and 95%. [Appendix C](appendix-c-scores/README.md#the-weight-of-each-task) gives these weights and others.
 
 Both rows give shares of today's work. Neither forecasts how many people will have jobs, which also depends on demand and on work that does not exist yet.
 
@@ -51,7 +54,7 @@ A family doctor's diagnosis in 2035 shows the arithmetic. The gate keeps none of
 | [appendix-a-method](appendix-a-method) | The full method, with the assumptions for both dates and the evidence for them |
 | [appendix-b-scoring-rules](appendix-b-scoring-rules) | The written rules that the AI models scored by |
 | [appendix-c-scores](appendix-c-scores) | Both models' scores and reasons for all 14,071 tasks, the results by task, occupation, and kind of work, and how far they depend on the choices made |
-| [appendix-d-tests-and-reviews](appendix-d-tests-and-reviews) | Seven test runs of the rules, and the author's own scores and choices |
+| [appendix-d-tests-and-reviews](appendix-d-tests-and-reviews) | Seven test runs of the rules, a first scoring of the whole catalog, and the author's own scores and choices |
 | [appendix-e-code](appendix-e-code) | The programs that produce every result and figure, and that can score new tasks |
 
 A reader who wants one job can open [occupations.csv](appendix-c-scores/occupations.csv), which GitHub shows as a table that can be searched. The scores of single tasks are in [scores.csv](appendix-c-scores/scores.csv). That file is too large for GitHub to show as a table and is best downloaded.

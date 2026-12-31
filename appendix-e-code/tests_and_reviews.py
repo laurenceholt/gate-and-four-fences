@@ -1,8 +1,8 @@
-"""The figures of Appendix D: the seven test runs, how far the models agreed, and the author's own readings.
+"""The figures of Appendix D: the seven test runs, the first full scoring, how far the models agreed, and the author's own readings.
 
     python3 tests_and_reviews.py
 
-Reads the test scores in appendix D and the final scores in appendix C. Writes test-runs.csv and agreement.csv in appendix D, and
+Reads the test scores and the first full scoring in appendix D and the final scores in appendix C. Writes test-runs.csv and agreement.csv in appendix D, and
 prints the summary of the author's readings. Every share is worked out with the final values of the levels (0, 15, 50, 85, and
 100%). The first two runs were made with 45% for "about half".
 """
@@ -67,13 +67,16 @@ for run in "1234567":
             if (run, m, year, "second") in S:
                 pairs.append(compare(f"run {run}", a, S[run, m, year, "second"], NAMES[m], NAMES[m] + ", again", year))
 final = [r for r in read(SCORES / "scores.csv") if is_counted(r)]
-for year in ("2045", "2035"):
-    a, b = ({r["id"]: levels(r, m, year) for r in final} for m in ("fable", "astra"))
-    pairs.append(compare("all tasks", a, b, "Claude Fable 5.2", "GPT-6.3 Astra", year))
+first = [r for r in read(TESTS / "first-full-scoring.csv") if is_counted(r)]
+F, A = "Claude Fable 5.2", "GPT-6.3 Astra"
+full = {(when, m, y): {r["id"]: levels(r, m, y) for r in rs} for when, rs in (("first", first), ("final", final)) for m in ("fable", "astra") for y in YEARS}
+for when, label in (("first", "first full scoring"), ("final", "final scoring")):
+    pairs += [compare(label, full[when, "fable", y], full[when, "astra", y], F, A, y) for y in ("2045", "2035")]
+pairs += [compare("first full scoring", full["first", m, y], full["final", m, y], name, name + ", final scoring", y) for m, name in (("fable", F), ("astra", A)) for y in ("2045", "2035")]
 write(TESTS / "agreement.csv", pairs)
 print("\nHow far two scorings agree (kappa with quadratic weights at the gate and the four fences)")
 for p in pairs:
-    print(f"  {p['scoring']:9s} {p['year']}  {p['first']:17s} | {p['second']:23s} {p['difference']:+5.1f} points, {p['pct_of_tasks_30_or_more_points_apart']:4.1f}% of tasks 30 or more apart, kappa", " ".join(f"{p[f'kappa_{s}']!s:>5s}" for s in STEPS))
+    print(f"  {p['scoring']:20s} {p['year']}  {p['first']:17s} | {p['second']:23s} {p['difference']:+5.1f} points, {p['pct_of_tasks_30_or_more_points_apart']:4.1f}% of tasks 30 or more apart, kappa", " ".join(f"{p[f'kappa_{s}']!s:>5s}" for s in STEPS))
 
 # 3. The 80 tasks that the author scored by hand for 2045
 hand = read(TESTS / "hand-scores.csv")
@@ -101,9 +104,9 @@ print("\nTrials on the 20 tasks, after the rules had changed, 2035")
 choice = {(r["run"], r["id"]): r for r in read(TESTS / "blind-readings.csv")}
 for (run, model, year, scoring), tasks in S.items():
     if "trial" in scoring and year == "2035":
-        his = {i: {k: int(q[f"{q['author_chose']}_2035_{k}"]) for k in STEPS} for i in tasks for q in [choice[tuple(i.removeprefix('run ').split(': '))]]}
-        print(f"  run {run}, {scoring}, {NAMES[model]}: machines take {st.mean(map(share, tasks.values())):.1f}% against {st.mean(map(share, his.values())):.1f}% by the readings chosen; "
-              f"friction at another level on {sum(tasks[i]['friction'] != his[i]['friction'] for i in tasks)} of {len(tasks)}; 30 or more points apart on {sum(abs(share(tasks[i]) - share(his[i])) >= 30 - 1e-6 for i in tasks)}")
+        chosen = {i: {k: int(q[f"{q['author_chose']}_2035_{k}"]) for k in STEPS} for i in tasks for q in [choice[tuple(i.removeprefix('run ').split(': '))]]}
+        print(f"  run {run}, {scoring}, {NAMES[model]}: machines take {st.mean(map(share, tasks.values())):.1f}% against {st.mean(map(share, chosen.values())):.1f}% by the readings chosen; "
+              f"friction at another level on {sum(tasks[i]['friction'] != chosen[i]['friction'] for i in tasks)} of {len(tasks)}; 30 or more points apart on {sum(abs(share(tasks[i]) - share(chosen[i])) >= 30 - 1e-6 for i in tasks)}")
 
 # 6. How often each model keeps anything at trust in 2045, where kappa has almost nothing to measure
 print("\nTrust above none in 2045, on all tasks:", ", ".join(f"{NAMES[n]} on {sum(levels(r, m, '2045')['trust'] > 0 for r in final)}" for m, n in (("fable", "claude-fable-5-2"), ("astra", "gpt-6.3-astra"))), f"of {len(final):,};",

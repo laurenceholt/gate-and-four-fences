@@ -31,17 +31,9 @@ def write(path, rows, names=None):
         w.writerows(rows)
 
 
-def as_given(row, model, year):
-    """The five levels as the model gave them."""
-    return {k: int(row[f"{model}_{year}_{k}"]) for k in STEPS}
-
-
 def levels(row, model, year):
-    """The five levels as they are used. In 2045 inertia alone keeps nothing for people (Appendix B)."""
-    v = as_given(row, model, year)
-    if year == "2045" and row[f"{model}_{year}_friction_kind"] == "inertia":
-        v["friction"] = 0
-    return v
+    """The five levels that the model gave."""
+    return {k: int(row[f"{model}_{year}_{k}"]) for k in STEPS}
 
 
 def widths(v, keep=KEEP, off=()):
@@ -67,7 +59,7 @@ def is_counted(row):
 
 
 def employment(occupations):
-    """US employees in each occupation, in a survey of May 2025 (Appendix C). None where the survey gives no figure.
+    """US employment in each occupation, in a survey of May 2025 (Appendix C). None where the survey gives no figure.
 
     The survey uses shorter codes than O*NET. Occupations that share one of its figures are given equal parts of it.
     """

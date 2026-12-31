@@ -14,8 +14,7 @@ Nothing is sent without --send, and SENDING COSTS MONEY or counts against a plan
 requests a model. The paper's run cost several hundred dollars at list prices.
 
 A file of your own needs three columns: id, occupation, and task. Score 2045 first, because each request for 2035 shows the model its
-own scores and reasons for 2045. The paper's tasks go out with the rules that the models received. Your own go out with the rules in
-for-reuse/, which also settle inertia in 2045 (see Appendix B). The option --rules changes that choice.
+own scores and reasons for 2045.
 """
 import argparse
 import concurrent.futures as cf
@@ -37,8 +36,8 @@ COLUMNS = ["id", "model", "occupation", "task", "upkeep", "buyer", "buyer_kind",
            "friction", "friction_kind", "friction_backwards", "friction_why", "price", "price_backwards", "price_why"]
 
 
-def rules(year, which):
-    return (RULES / ("for-reuse" if which == "reuse" else "") / f"rules-{year}.txt").read_text(encoding="utf-8")
+def rules(year):
+    return (RULES / f"rules-{year}.txt").read_text(encoding="utf-8")
 
 
 def paper_batches():
@@ -121,8 +120,6 @@ def shares(files):
         aside = {r["id"] for r in rows if str(r["upkeep"]) == "1"}
         for r in rows:
             v = {k: int(r[k]) for k in STEPS}
-            if year == "2045" and r["friction_kind"] == "inertia":
-                v["friction"] = 0
             by.setdefault(r["id"], []).append((r["task"], widths(v)[-1]))
         print(f"\n{path} (read as {year}): share of each task that machines take")
         for i, v in by.items():
@@ -143,7 +140,6 @@ def main():
     a.add_argument("--model", default="claude-fable-5-2")
     a.add_argument("--effort", default="high")
     a.add_argument("--earlier", help="for 2035: the file of the model's replies for 2045")
-    a.add_argument("--rules", choices=["paper", "reuse"])
     a.add_argument("--send", action="store_true", help="send the requests, which costs money")
     a.add_argument("--out", help="the CSV file for the replies; tasks that it already holds are not sent again")
     a.add_argument("--workers", type=int, default=4, help="requests at a time")
@@ -161,7 +157,7 @@ def main():
         if not source:
             sys.exit("a request for 2035 needs --earlier, the file of the model's replies for 2045")
         earlier = {r["id"]: r for r in read(source) if r["model"] == label}
-    text = rules(a.year, a.rules or ("reuse" if a.tasks else "paper"))
+    text = rules(a.year)
     if not a.send:
         print(f"INSTRUCTIONS\n\n{text.strip()}\n\n\nMESSAGE\n")
         print("\n\n----------\n\n".join(message(b, earlier) for b in batches))

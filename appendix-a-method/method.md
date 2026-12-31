@@ -24,10 +24,11 @@ within the occupation in which it appears.
 
 **1.4 The buyer.** For each task the scorer first identifies the buyer, defined as whoever the task is
 done for and would choose between a person and a machine to do it. The buyer may be a customer or client
-outside the organization that does the work, the employer or colleagues inside it, or the public. Several
-parties may have a say in the same task, as a patient, a hospital and an insurer do. The rules leave the
-scorer to name the one who would choose, and the two scoring models named the same kind of buyer on 90%
-of tasks.
+outside the organization that does the work, the employer or colleagues inside it, or the public.
+Several parties may have a say in the same task, as a patient, a hospital and an insurer do. The rules
+leave the scorer to name the one who would choose, and the two scoring models named the same kind of
+buyer on 90% of tasks. Ransom and Whittle (2026) take the same step, and have their models name the
+intended recipient of each task before scoring it (point 2.8.9).
 
 **1.5 The gate.** The first score for each task is at the gate, which holds the occasions on which a
 human is fundamentally what the buyer wants. On those occasions a machine could not supply the thing
@@ -78,7 +79,10 @@ twenty. A small slice means up to a quarter. About half means between a quarter 
 means more than three-quarters, and all means all or all but a trace. The scale is symmetric about one
 half, so it reads the same for the share that people keep and for the share that passes to machines. The
 scale of shares of time in O\*NET's own survey of work context has the same form, running from never
-through about half the time to continually or almost continually.
+through about half the time to continually or almost continually. One score departs from these bands.
+Where rules and inertia each keep a small slice of the work at friction, the two together keep 0.28 of it
+and are still scored as a small slice (point 1.15). The scorer gave one level for the two, so the scores
+do not show how much of it is due to each.
 
 **1.14 From scores to results.** The three middle steps of the scale are given values near the middle of
 their bands, 0.15 for a small slice, 0.5 for about half and 0.85 for most. None is counted as 0 and all
@@ -477,7 +481,10 @@ those activities are scored.
 
 **2.8.4 Weights.** Estimates of employment or pay would require weights for each task within its
 occupation and for each occupation in the economy. O\*NET gives no shares of working time (point 2.8.7),
-so weights for tasks would have to come from other sources.
+so weights for tasks would have to come from other sources. The results therefore give a short task as
+much weight as a long one. Estimates of task times that Claude made for another study (Legate-Yang and
+Massenkoff, 2026) allow a test. With tasks weighted by them and occupations by US employment, machines
+would take 48% of the work in 2035 in place of 50%, and 95% in 2045 in place of 96%.
 
 **2.8.5 Complementary tasks.** The scores treat each task on its own, whereas the tasks of a job are
 complements, and the exposure of tasks to automation need not predict the loss of jobs (Gans and
@@ -503,8 +510,8 @@ results comparable. It has well-known limits (National Research Council, 2010; H
 
 **2.8.7 Four limits of O\*NET that matter here.** The task statements describe today's jobs and are
 revised unevenly, release 31.0 having updated 208 of some 920 occupations. They carry ratings of
-importance and frequency but no shares of working time, so tasks cannot be weighted by the time they
-take. They do not say for whom a task is done, so the scorer must infer the buyer. Finally, about 90
+importance and frequency but no shares of working time, so O\*NET alone cannot weight tasks by the time
+they take. They do not say for whom a task is done, so the scorer must infer the buyer. Finally, about 90
 residual occupations have no task statements. We use the statements only as descriptions of work, and
 none of O\*NET's ratings enters a score.
 
@@ -518,17 +525,20 @@ as transitional (Trammell, in Patel, 2026). On those assumptions little is held 
 assumptions lie between those of Imas and those of Trammell, with a narrow gate, low friction, and a
 preference for a person that lasts where results cannot be measured.
 
-**2.8.9 The buyer in earlier studies.** We know of no earlier study that identifies, for each task, the
-person it is done for, as point 1.4 does. Studies built on O\*NET ask whether AI can perform a task or
+**2.8.9 The buyer in earlier studies.** Studies built on O\*NET ask whether AI can perform a task or
 speed it up (Eloundou et al., 2023; Contreras et al., 2026), whether people already use AI for it (Handa
-et al., 2025; Tomlinson et al., 2025), or whether workers want AI to perform it (Shao et al., 2025). The
-nearest approaches work at the level of the occupation. Contreras et al. (2026) report beside their
-measure an index they call the relational nexus, part of which marks occupations in which the client pays
-for the person as well as the output, and the index leaves every task's score unchanged. Friis and Riley
-(2025) ask members of the public whether AI should assist with, or fully take over, the core tasks of 940
-occupations. OpenAI's framework rates whether people stay essential to each occupation and names
-customers' wish for human interaction as one reason they may (Richmond, 2026). None of these studies asks
-who a given task is done for.
+et al., 2025; Tomlinson et al., 2025), or whether workers want AI to perform it (Shao et al., 2025).
+Ransom and Whittle (2026) begin, as section 1 does, with who each task is done for. Their models name
+the intended recipient of each of 2,647 tasks in UK occupations and judge whether AI could by itself
+produce work that the recipient would accept. They give one score for whether the work is good enough,
+and do not score separately the reasons that a recipient may have for wanting a person. Three other
+studies consider the buyer at the level of the occupation. Contreras et al. (2026) report beside their
+measure an index they call the relational nexus, part of which stands for occupations in which customers
+are likely to value the person behind the work, and the index leaves every task's score unchanged. Friis
+and Riley (2025) ask members of the public whether AI should assist with, or fully take over, the core
+tasks of 940 occupations. OpenAI's framework rates whether people stay essential to each occupation and
+names customers' wish for human interaction as one reason they may (Richmond, 2026). None of these three
+asks who a given task is done for.
 
 ## 3. Assumptions for 2035
 
@@ -692,10 +702,10 @@ place. The spread of self-driving taxis, which are in commercial service, has by
 local regulators and by the opposition of incumbent drivers and others (The Economist, 2026a).
 
 **3.5.4 Laws that require a person.** Laws that require a person can also come quickly. In health
-insurance, about eleven states have passed laws that allow an insurer to use AI to approve a claim but
-require a licensed clinician to deny one, six of them by August 2025 and five more in 2026 (Cooley, 2025;
-Holland & Knight, 2026). These laws added a requirement for a person and repealed no license, so they
-are consistent with the assumption of point 3.5.2 that occupational licensing remains in force.
+insurance, several states have enacted laws that require a person to review certain decisions to refuse
+prior authorization (Cooley, 2025; Holland & Knight, 2026). These laws added a requirement for a person
+and repealed no license, so they are consistent with the assumption of point 3.5.2 that occupational
+licensing remains in force.
 
 **3.5.5 Rules reserve particular acts.** We assume that a license reserves only particular acts within an
 occupation. Rules on delegation generally allow unlicensed staff to prepare material, keep records other
@@ -1105,8 +1115,8 @@ Comin, D., and Mestieri, M. (2014). Technology diffusion: measurement, causes, a
 Aghion and S. N. Durlauf (eds.), Handbook of Economic Growth, volume 2. Elsevier.
 
 Contreras, M. J., Galindo, J., Gómez Llabrés, C., and Hidalgo Pérez, M. (2026). Delegate, augment,
-support: a nested task-level measure of generative-AI exposure. EsadeEcPol Working Paper, November 21st.
-https://www.esade.edu/ecpol/wp-content/uploads/2026/11/EsadeEcPol_WorkingPaper_delegate-augment-support_2026-11-21.pdf
+support: a nested task-level measure of generative-AI exposure. EsadeEcPol Working Paper, December 26th.
+https://www.esade.edu/ecpol/en/publications/replace-augment-support-a-nested-task-level-measure-of-generative-ai-exposure-for-the-full-onet-catalogue/
 
 Cooley (2025). Will AI be your new doctor? Probably not, thanks to recent trends in state regulation.
 August 7th.
@@ -1218,6 +1228,9 @@ Prevention, 26(sup1), S8 to S20. https://pubmed.ncbi.nlm.nih.gov/40378124/
 Kwa, T., West, B., Becker, J., and others (2025). Measuring AI ability to complete long software tasks.
 Advances in Neural Information Processing Systems 38 (NeurIPS 2025). https://arxiv.org/abs/2503.14499
 
+Legate-Yang, R., and Massenkoff, M. (2026). What work can robots do? Anthropic, September 30th.
+https://www.anthropic.com/research/what-work-can-robots-do
+
 McElheran, K., Li, J. F., Brynjolfsson, E., Kroff, Z., Dinlersoz, E., Foster, L., and Zolas, N. (2024).
 AI adoption in America: who, what, and where. Journal of Economics & Management Strategy, 33(2), 375 to
 415.
@@ -1244,6 +1257,9 @@ https://populace.org/s/Purpose-of-Education-Index.pdf
 RAND (2026). Nearly 1 in 5 U.S. adolescents and young adults use AI chatbots for mental health advice.
 Press release, June 1st.
 https://www.rand.org/news/press/2026/06/nearly-1-in-5-us-adolescents-and-young-adults-use-ai.html
+
+Ransom, J., and Whittle, R. (2026). A framework for assessing AI exposure and output quality across UK
+occupations and regions. SSRN 6460768. https://doi.org/10.2139/ssrn.6460768
 
 RIAA (2026). 2025 year-end music industry revenue report. Recording Industry Association of America,
 March. https://www.riaa.com/wp-content/uploads/2026/03/RIAA-Year-End-Revenue-2025.pdf

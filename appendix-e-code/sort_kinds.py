@@ -17,7 +17,7 @@ import random
 import sys
 from fractions import Fraction
 
-from core import SCORES, STEPS, as_given, read, write
+from core import SCORES, STEPS, TESTS, levels, read, write
 from models import ask
 
 HUNDREDTHS = [0, 15, 50, 85, 100]
@@ -45,15 +45,17 @@ Return only lines of the form id,code with one line for each task, in the order 
 THE TASKS
 """
 
-rows = [r for r in read(SCORES / "scores.csv") if r["fable_2035_upkeep"] == r["fable_2045_upkeep"] == "0"]      # Fable's scores were the only full set at the time
+# The kinds were drawn up after the first full scoring (Appendix D), when Fable's were the only full set of scores.
+first = {r["id"]: r for r in read(TESTS / "first-full-scoring.csv")}
+rows = [{**first[r["id"]], **{k: r[k] for k in ("id", "occupation", "task")}} for r in read(SCORES / "scores.csv") if first[r["id"]]["fable_2035_upkeep"] == first[r["id"]]["fable_2045_upkeep"] == "0"]
 lines = lambda rs: "\n".join(f"{r['id']} | {r['occupation']} | {r['task']}" for r in rs)
 
 
 def kept(r):
-    """The percentage of a task that people keep in 2045 by Fable's levels as given, worked out exactly."""
+    """The percentage of a task that people keep in 2045 by Fable's levels in the first full scoring, worked out exactly."""
     share = Fraction(1)
     for k in STEPS:
-        share *= Fraction(100 - HUNDREDTHS[as_given(r, "fable", "2045")[k]], 100)
+        share *= Fraction(100 - HUNDREDTHS[levels(r, "fable", "2045")[k]], 100)
     return 100 * (1 - share)
 
 

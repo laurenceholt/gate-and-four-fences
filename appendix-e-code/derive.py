@@ -39,16 +39,13 @@ for r in rows:
         for m in MODELS:
             W[m, y, r["id"]] = widths(levels(r, m, y))
         W["both", y, r["id"]] = average(r, y)
-        for m in MODELS:
-            r[f"{m}_{y}_friction_used"] = levels(r, m, y)["friction"]
         for k, w in zip(STEPS[:-1], W["both", y, r["id"]][1:]):
             r[f"after_{k}_{y}"] = round(w, 2)
         r[f"machines_take_{y}"] = round(W["both", y, r["id"]][-1], 2)
         for m in MODELS:
             r[f"machines_take_{y}_{m}"] = round(W[m, y, r["id"]][-1], 2)
         r[f"points_apart_{y}"] = round(abs(W["fable", y, r["id"]][-1] - W["astra", y, r["id"]][-1]), 2)
-RESULT = ["counted"] + [n for y in YEARS for n in (
-    ["fable_2045_friction_used", "astra_2045_friction_used"] if y == "2045" else []) + [f"after_{k}_{y}" for k in STEPS[:-1]] + [
+RESULT = ["counted"] + [n for y in YEARS for n in [f"after_{k}_{y}" for k in STEPS[:-1]] + [
     f"machines_take_{y}", f"machines_take_{y}_fable", f"machines_take_{y}_astra", f"points_apart_{y}"]]
 write(SCORES / "scores.csv", [{n: r[n] if n == "counted" or n not in RESULT or r["counted"] else "" for n in ABOUT + GIVEN + RESULT} for r in rows])
 counted = [r for r in rows if r["counted"]]
@@ -73,7 +70,7 @@ def table(name, key, label):
     return out
 
 
-staff = employment({r["onet_soc"] for r in rows})            # US employees, blank where the survey gives no figure
+staff = employment({r["onet_soc"] for r in rows})            # US employment, blank where the survey gives no figure
 jobs = table("occupations.csv", lambda r: (r["onet_soc"], r["occupation"]), lambda g, rs: {"onet_soc": g[0], "occupation": g[1], "employment": "" if staff[g[0]] is None else round(staff[g[0]])})
 table("occupation-groups.csv", lambda r: r["onet_soc"][:2], lambda g, rs: {"soc_group": g, "group": GROUPS[g], "occupations": len({r["onet_soc"] for r in rs})})
 

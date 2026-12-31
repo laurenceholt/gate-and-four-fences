@@ -3,19 +3,19 @@
   "all tasks": {
    "2035": [
     100.0,
-    97.98,
-    75.8,
-    74.66,
-    52.22,
-    50.25
+    98.12,
+    75.94,
+    74.82,
+    52.54,
+    50.59
    ],
    "2045": [
     100.0,
-    98.04,
-    98.03,
-    97.88,
-    96.33,
-    94.7
+    98.19,
+    98.19,
+    98.08,
+    96.92,
+    95.36
    ]
   },
   "T09274": {
@@ -115,11 +115,11 @@
      100.0,
      15.0,
      15.0,
-     12.8,
-     12.8
+     10.1,
+     10.1
     ],
     "fable": 12.8,
-    "astra": 12.8
+    "astra": 7.5
    },
    "2045": {
     "average": [
@@ -243,10 +243,10 @@
      85.0,
      85.0,
      85.0,
-     78.6,
-     66.8
+     85.0,
+     72.2
     ],
-    "fable": 61.4,
+    "fable": 72.2,
     "astra": 72.2
    }
   },
@@ -257,26 +257,26 @@
    "2035": {
     "average": [
      100.0,
-     92.5,
-     92.5,
-     78.6,
-     11.8,
-     7.8
+     85.0,
+     85.0,
+     72.2,
+     10.8,
+     7.3
     ],
     "fable": 9.2,
-    "astra": 6.4
+    "astra": 5.4
    },
    "2045": {
     "average": [
      100.0,
-     92.5,
-     92.5,
-     78.6,
-     66.8,
-     56.8
+     85.0,
+     85.0,
+     72.2,
+     61.4,
+     52.2
     ],
     "fable": 52.2,
-    "astra": 61.4
+    "astra": 52.2
    }
   },
   "T09904": {
@@ -345,7 +345,7 @@
     "Athletes and Sports Competitors"
    ],
    "tasks": 5,
-   "people keep": 72.0
+   "people keep": 68.5
   },
   "Coaches": {
    "role": "Playing sport and games",
@@ -353,7 +353,7 @@
     "Coaches and Scouts"
    ],
    "tasks": 16,
-   "people keep": 23.0
+   "people keep": 21.6
   },
   "Dancers": {
    "role": "Performing and directing live shows",
@@ -361,15 +361,15 @@
     "Dancers"
    ],
    "tasks": 6,
-   "people keep": 90.8
+   "people keep": 92.1
   },
   "Musicians and singers": {
    "role": "Performing and directing live shows",
    "jobs": [
     "Musicians and Singers"
    ],
-   "tasks": 8,
-   "people keep": 74.7
+   "tasks": 7,
+   "people keep": 71.9
   },
   "Actors": {
    "role": "Performing and directing live shows",
@@ -385,7 +385,7 @@
     "Clergy"
    ],
    "tasks": 21,
-   "people keep": 63.1
+   "people keep": 61.2
   },
   "Craft artists": {
    "role": "Making art and craft of one's own",
@@ -393,7 +393,7 @@
     "Craft Artists"
    ],
    "tasks": 14,
-   "people keep": 46.4
+   "people keep": 46.2
   },
   "Creative writers": {
    "role": "Making art and craft of one's own",
@@ -409,7 +409,7 @@
     "Fine Artists, Including Painters, Sculptors, and Illustrators"
    ],
    "tasks": 6,
-   "people keep": 36.9
+   "people keep": 38.1
   },
   "Special education teachers": {
    "role": "Raising the young, teaching, and coaching",
@@ -421,7 +421,7 @@
     "Special Education Teachers, Elementary School"
    ],
    "tasks": 156,
-   "people keep": 26.9
+   "people keep": 25.7
   },
   "Nannies": {
    "role": "Raising the young, teaching, and coaching",
@@ -429,7 +429,7 @@
     "Nannies"
    ],
    "tasks": 18,
-   "people keep": 24.6
+   "people keep": 22.6
   },
   "Elementary school teachers": {
    "role": "Raising the young, teaching, and coaching",
@@ -437,7 +437,7 @@
     "Elementary School Teachers, Except Special Education"
    ],
    "tasks": 35,
-   "people keep": 18.6
+   "people keep": 15.5
   },
   "Mental health counselors": {
    "role": "Caring for the old, the sick, and the troubled",
@@ -445,7 +445,7 @@
     "Mental Health Counselors"
    ],
    "tasks": 26,
-   "people keep": 22.4
+   "people keep": 21.0
   },
   "Family doctors": {
    "role": "Caring for the old, the sick, and the troubled",
@@ -453,7 +453,7 @@
     "Family Medicine Physicians"
    ],
    "tasks": 11,
-   "people keep": 21.9
+   "people keep": 18.2
   },
   "Registered nurses": {
    "role": "Caring for the old, the sick, and the troubled",
@@ -461,7 +461,7 @@
     "Registered Nurses"
    ],
    "tasks": 15,
-   "people keep": 18.0
+   "people keep": 16.8
   },
   "Home health aides": {
    "role": "Caring for the old, the sick, and the troubled",
@@ -469,7 +469,7 @@
     "Home Health Aides"
    ],
    "tasks": 12,
-   "people keep": 16.1
+   "people keep": 16.9
   },
   "Judges": {
    "role": "Governing, justice, and community",
@@ -477,7 +477,7 @@
     "Judges, Magistrate Judges, and Magistrates"
    ],
    "tasks": 15,
-   "people keep": 13.9
+   "people keep": 12.9
   },
   "Chief executives": {
    "role": "Governing, justice, and community",
@@ -485,7 +485,7 @@
     "Chief Executives"
    ],
    "tasks": 20,
-   "people keep": 11.8
+   "people keep": 11.7
   }
  }
 }

@@ -1,180 +1,180 @@
 {
- "tasks": 13838,
+ "tasks": 13836,
  "jobs": 910,
  "2035": {
-  "machines_take": 50.25,
-  "fable": 49.24,
-  "astra": 51.27,
+  "machines_take": 50.5925,
+  "fable": 49.9795,
+  "astra": 51.2055,
   "band": [
    100.0,
-   97.98,
-   75.8,
-   74.66,
-   52.22,
-   50.25
+   98.1205,
+   75.9389,
+   74.8245,
+   52.5361,
+   50.5925
   ],
   "kept_by_step": {
-   "gate": 2.02,
-   "gap": 22.18,
-   "trust": 1.14,
-   "friction": 22.44,
-   "price": 1.97
+   "gate": 1.8795,
+   "gap": 22.1816,
+   "trust": 1.1144,
+   "friction": 22.2884,
+   "price": 1.9436
   },
   "share_of_what_people_keep_by_step": {
-   "gate": 4.1,
-   "gap": 44.6,
-   "trust": 2.3,
-   "friction": 45.1,
-   "price": 4.0
+   "gate": 3.8041,
+   "gap": 44.8952,
+   "trust": 2.2555,
+   "friction": 45.1114,
+   "price": 3.9338
   },
   "each_step_alone_would_keep": {
-   "gate": 2.02,
-   "gap": 22.45,
-   "trust": 1.5,
-   "friction": 31.84,
-   "price": 4.32
+   "gate": 1.8795,
+   "gap": 22.4322,
+   "trust": 1.4582,
+   "friction": 31.5362,
+   "price": 4.233
   },
   "pct_of_tasks": {
-   "wholly_to_machines": 5.5,
-   "at_least_95_to_machines": 5.5,
-   "over_three_quarters_to_machines": 29.0,
-   "quarter_to_three_quarters": 43.5,
-   "under_a_quarter_to_machines": 27.5,
-   "none_to_machines": 1.3,
-   "people_keep_half_or_more": 52.7,
-   "people_keep_a_quarter_or_more": 71.0
+   "wholly_to_machines": 5.3195,
+   "at_least_95_to_machines": 5.3195,
+   "over_three_quarters_to_machines": 29.9725,
+   "quarter_to_three_quarters": 42.852,
+   "under_a_quarter_to_machines": 27.1755,
+   "none_to_machines": 1.3732,
+   "people_keep_half_or_more": 52.4935,
+   "people_keep_a_quarter_or_more": 70.0275
   },
   "jobs": {
-   "each_job_once": 51.02,
-   "people_keep_half_or_more": 434,
-   "people_keep_a_quarter_or_more": 767,
+   "each_job_once": 51.3068,
+   "people_keep_half_or_more": 423,
+   "people_keep_a_quarter_or_more": 768,
    "machines_take_all_of": 2,
-   "machines_take_95_or_more_of": 7,
+   "machines_take_95_or_more_of": 8,
    "most_kept": [
     [
-     "Oral and Maxillofacial Surgeons",
-     97.1,
-     12
-    ],
-    [
      "Dancers",
-     96.5,
+     97.8021,
      6
     ],
     [
-     "Prosthodontists",
-     95.0,
+     "Oral and Maxillofacial Surgeons",
+     97.4234,
      12
     ],
     [
-     "Athletes and Sports Competitors",
-     92.0,
-     5
+     "Prosthodontists",
+     94.6473,
+     12
     ],
     [
      "Paramedics",
-     91.3,
+     90.0471,
      12
-    ],
-    [
-     "Musical Instrument Repairers and Tuners",
-     89.9,
-     12
-    ],
-    [
-     "Surgical Assistants",
-     89.6,
-     20
-    ],
-    [
-     "Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",
-     89.4,
-     7
     ],
     [
      "Special Education Teachers, Kindergarten",
-     89.2,
+     89.4235,
      25
     ],
     [
      "Special Education Teachers, Preschool",
-     88.8,
+     89.1727,
      35
     ],
     [
-     "Special Education Teachers, Elementary School",
-     88.6,
-     29
+     "Athletes and Sports Competitors",
+     89.025,
+     5
     ],
     [
-     "Teaching Assistants, Special Education",
-     88.1,
+     "Surgical Assistants",
+     89.0,
      20
     ],
     [
+     "Special Education Teachers, Elementary School",
+     88.79,
+     29
+    ],
+    [
      "Paperhangers",
-     88.0,
+     88.75,
      2
     ],
     [
-     "Urologists",
-     87.9,
-     14
-    ],
-    [
-     "Optometrists",
-     87.4,
-     10
-    ],
-    [
-     "Anesthesiologist Assistants",
-     87.3,
-     15
-    ],
-    [
      "Dentists, General",
-     87.2,
+     88.0967,
      19
     ],
     [
-     "Emergency Medicine Physicians",
-     86.8,
-     17
+     "Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",
+     87.8214,
+     7
     ],
     [
-     "Special Education Teachers, Secondary School",
-     86.7,
-     32
+     "Musical Instrument Repairers and Tuners",
+     87.7375,
+     12
     ],
     [
-     "Kindergarten Teachers, Except Special Education",
-     86.7,
-     35
+     "Urologists",
+     87.6583,
+     14
+    ],
+    [
+     "Teaching Assistants, Special Education",
+     87.6416,
+     20
+    ],
+    [
+     "Anesthesiologist Assistants",
+     87.1583,
+     15
     ],
     [
      "Nurse Anesthetists",
-     86.6,
+     86.916,
      23
     ],
     [
-     "Special Education Teachers, Middle School",
-     86.6,
-     35
-    ],
-    [
      "Surgical Technologists",
-     86.4,
+     86.774,
      13
     ],
     [
-     "Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",
-     85.6,
-     11
+     "Special Education Teachers, Secondary School",
+     86.762,
+     32
+    ],
+    [
+     "Emergency Medicine Physicians",
+     86.7213,
+     17
+    ],
+    [
+     "Kindergarten Teachers, Except Special Education",
+     86.1053,
+     35
     ],
     [
      "Plasterers and Stucco Masons",
-     85.5,
+     85.8156,
      6
+    ],
+    [
+     "Funeral Attendants",
+     85.7637,
+     16
+    ],
+    [
+     "Optometrists",
+     85.6451,
+     10
+    ],
+    [
+     "Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",
+     85.4716,
+     11
     ]
    ],
    "least_kept": [
@@ -189,227 +189,227 @@
      4
     ],
     [
-     "Data Entry Keyers",
-     1.5,
-     5
-    ],
-    [
-     "Insurance Claims and Policy Processing Clerks",
-     2.5,
-     15
-    ],
-    [
      "Billing and Posting Clerks",
-     3.2,
+     2.1429,
      7
     ],
     [
      "Desktop Publishers",
-     3.5,
+     2.8846,
      13
     ],
     [
+     "Data Entry Keyers",
+     3.0,
+     5
+    ],
+    [
+     "Insurance Claims and Policy Processing Clerks",
+     3.6667,
+     15
+    ],
+    [
      "Payroll and Timekeeping Clerks",
-     4.7,
+     4.2054,
      14
     ],
     [
      "Proofreaders and Copy Markers",
-     5.3,
+     4.3819,
      9
     ],
     [
      "Bookkeeping, Accounting, and Auditing Clerks",
-     5.6,
+     5.0096,
      13
     ],
     [
-     "Human Resources Assistants, Except Payroll and Timekeeping",
-     7.2,
-     10
+     "Order Clerks",
+     6.5114,
+     11
     ],
     [
-     "Statistical Assistants",
-     7.4,
+     "Human Resources Assistants, Except Payroll and Timekeeping",
+     6.525,
      10
     ],
     [
      "Web Developers",
-     7.4,
+     7.0852,
      22
     ]
    ]
   },
-  "half_of_what_people_keep_is_in_this_pct_of_tasks": 28.1,
+  "half_of_what_people_keep_is_in_this_pct_of_tasks": 27.8982,
   "where_what_people_keep_lies": {
    "none of the 32 kinds": {
-    "pct_of_all_kept": 54.4,
-    "pct_of_tasks": 64.2,
-    "people_keep_pct_of_it": 42.2
+    "pct_of_all_kept": 54.731,
+    "pct_of_tasks": 64.1659,
+    "people_keep_pct_of_it": 42.1426
    },
    "other named kinds": {
-    "pct_of_all_kept": 16.4,
-    "pct_of_tasks": 15.0,
-    "people_keep_pct_of_it": 54.3
+    "pct_of_all_kept": 16.3904,
+    "pct_of_tasks": 15.0369,
+    "people_keep_pct_of_it": 53.8551
    },
    "caring": {
-    "pct_of_all_kept": 14.2,
-    "pct_of_tasks": 8.9,
-    "people_keep_pct_of_it": 79.9
+    "pct_of_all_kept": 14.2254,
+    "pct_of_tasks": 8.8573,
+    "people_keep_pct_of_it": 79.3516
    },
    "young": {
-    "pct_of_all_kept": 9.3,
-    "pct_of_tasks": 7.4,
-    "people_keep_pct_of_it": 62.8
+    "pct_of_all_kept": 9.0812,
+    "pct_of_tasks": 7.3685,
+    "people_keep_pct_of_it": 60.8917
    },
    "governing": {
-    "pct_of_all_kept": 2.7,
-    "pct_of_tasks": 2.0,
-    "people_keep_pct_of_it": 67.0
+    "pct_of_all_kept": 2.6314,
+    "pct_of_tasks": 1.9803,
+    "people_keep_pct_of_it": 65.6504
    },
    "art": {
-    "pct_of_all_kept": 1.2,
-    "pct_of_tasks": 1.3,
-    "people_keep_pct_of_it": 42.6
+    "pct_of_all_kept": 1.1576,
+    "pct_of_tasks": 1.3479,
+    "people_keep_pct_of_it": 42.4327
    },
    "worship": {
-    "pct_of_all_kept": 1.0,
-    "pct_of_tasks": 0.6,
-    "people_keep_pct_of_it": 78.3
+    "pct_of_all_kept": 0.9575,
+    "pct_of_tasks": 0.618,
+    "people_keep_pct_of_it": 76.5592
    },
    "performing": {
-    "pct_of_all_kept": 0.6,
-    "pct_of_tasks": 0.4,
-    "people_keep_pct_of_it": 67.3
+    "pct_of_all_kept": 0.5488,
+    "pct_of_tasks": 0.4011,
+    "people_keep_pct_of_it": 67.5932
    },
    "sport": {
-    "pct_of_all_kept": 0.3,
-    "pct_of_tasks": 0.2,
-    "people_keep_pct_of_it": 61.4
+    "pct_of_all_kept": 0.2766,
+    "pct_of_tasks": 0.2241,
+    "people_keep_pct_of_it": 61.0055
    }
   },
   "seven_roles": {
-   "pct_of_all_kept": 29.1,
-   "pct_of_tasks": 20.8
+   "pct_of_all_kept": 28.8786,
+   "pct_of_tasks": 20.7972
   },
   "largest_other_kinds": [
    [
     "None of these",
-    54.4
+    54.731
    ],
    [
     "Hiring and supervising staff",
-    5.4
+    5.3637
    ],
    [
     "Policing, guarding and enforcing the law",
-    2.6
+    2.5487
    ],
    [
     "Serving customers and guests in person",
-    2.5
+    2.5078
    ],
    [
     "Scholarly research and publishing",
-    1.8
+    1.7879
    ],
    [
     "Preparing and serving food",
-    1.4
+    1.4462
    ],
    [
     "Advising clients on law, money, property or business",
-    1.2
+    1.1988
    ],
    [
     "Supervising students' or trainees' practice and research",
-    0.8
+    0.7927
    ]
   ]
  },
  "2045": {
-  "machines_take": 94.7,
-  "fable": 93.75,
-  "astra": 95.66,
+  "machines_take": 95.3587,
+  "fable": 94.789,
+  "astra": 95.9284,
   "band": [
    100.0,
-   98.04,
-   98.03,
-   97.88,
-   96.33,
-   94.7
+   98.191,
+   98.1872,
+   98.0834,
+   96.9202,
+   95.3587
   ],
   "kept_by_step": {
-   "gate": 1.96,
-   "gap": 0.0,
-   "trust": 0.16,
-   "friction": 1.55,
-   "price": 1.63
+   "gate": 1.809,
+   "gap": 0.0038,
+   "trust": 0.1038,
+   "friction": 1.1631,
+   "price": 1.5616
   },
   "share_of_what_people_keep_by_step": {
-   "gate": 37.0,
-   "gap": 0.1,
-   "trust": 2.9,
-   "friction": 29.2,
-   "price": 30.8
+   "gate": 38.977,
+   "gap": 0.0818,
+   "trust": 2.236,
+   "friction": 25.0607,
+   "price": 33.6446
   },
   "each_step_alone_would_keep": {
-   "gate": 1.96,
-   "gap": 0.0,
-   "trust": 0.17,
-   "friction": 1.6,
-   "price": 1.85
+   "gate": 1.809,
+   "gap": 0.0038,
+   "trust": 0.109,
+   "friction": 1.1907,
+   "price": 1.7482
   },
   "pct_of_tasks": {
-   "wholly_to_machines": 71.0,
-   "at_least_95_to_machines": 71.0,
-   "over_three_quarters_to_machines": 93.5,
-   "quarter_to_three_quarters": 6.3,
-   "under_a_quarter_to_machines": 0.2,
-   "none_to_machines": 0.0,
-   "people_keep_half_or_more": 1.1,
-   "people_keep_a_quarter_or_more": 6.5
+   "wholly_to_machines": 74.8265,
+   "at_least_95_to_machines": 74.8265,
+   "over_three_quarters_to_machines": 94.283,
+   "quarter_to_three_quarters": 5.5652,
+   "under_a_quarter_to_machines": 0.1518,
+   "none_to_machines": 0.0434,
+   "people_keep_half_or_more": 1.0552,
+   "people_keep_a_quarter_or_more": 5.717
   },
   "jobs": {
-   "each_job_once": 95.11,
+   "each_job_once": 95.6835,
    "people_keep_half_or_more": 6,
-   "people_keep_a_quarter_or_more": 18,
-   "machines_take_all_of": 379,
-   "machines_take_95_or_more_of": 645,
+   "people_keep_a_quarter_or_more": 15,
+   "machines_take_all_of": 426,
+   "machines_take_95_or_more_of": 669,
    "most_kept": [
     [
      "Dancers",
-     90.8,
+     92.0833,
      6
     ],
     [
      "Musicians and Singers",
-     74.7,
-     8
+     71.9464,
+     7
+    ],
+    [
+     "Models",
+     71.25,
+     1
     ],
     [
      "Athletes and Sports Competitors",
-     72.0,
+     68.5,
      5
     ],
     [
      "Actors",
-     64.6,
+     64.5694,
      9
     ],
     [
      "Clergy",
-     63.1,
+     61.2253,
      21
     ],
     [
-     "Models",
-     57.5,
-     1
-    ],
-    [
      "Craft Artists",
-     46.4,
+     46.1518,
      14
     ],
     [
@@ -419,88 +419,88 @@
     ],
     [
      "Fine Artists, Including Painters, Sculptors, and Illustrators",
-     36.9,
+     38.125,
      6
     ],
     [
      "Choreographers",
-     36.8,
+     37.7656,
      16
     ],
     [
      "Music Directors and Composers",
-     30.1,
+     30.5324,
      27
     ],
     [
      "Special Education Teachers, Preschool",
-     28.2,
+     26.9864,
      35
     ],
     [
      "Special Education Teachers, Elementary School",
-     27.1,
+     26.0942,
      29
     ],
     [
-     "Special Education Teachers, Middle School",
-     26.7,
-     35
-    ],
-    [
      "Special Education Teachers, Secondary School",
-     26.4,
+     26.0588,
      32
     ],
     [
      "Special Education Teachers, Kindergarten",
-     26.0,
+     25.3855,
      25
     ],
     [
-     "Directors, Religious Activities and Education",
-     25.5,
-     17
-    ],
-    [
-     "Mental Health and Substance Abuse Social Workers",
-     25.5,
-     10
-    ],
-    [
-     "Broadcast Announcers and Radio Disc Jockeys",
-     24.7,
-     19
-    ],
-    [
-     "Nannies",
-     24.6,
-     18
-    ],
-    [
-     "Adapted Physical Education Specialists",
-     23.5,
-     19
-    ],
-    [
-     "Teaching Assistants, Special Education",
-     23.3,
-     20
-    ],
-    [
-     "Recreational Therapists",
-     23.2,
-     11
-    ],
-    [
-     "Kindergarten Teachers, Except Special Education",
-     23.0,
+     "Special Education Teachers, Middle School",
+     23.9393,
      35
     ],
     [
+     "Nannies",
+     22.6406,
+     18
+    ],
+    [
      "Pediatricians, General",
-     23.0,
+     22.5,
      13
+    ],
+    [
+     "Mental Health and Substance Abuse Social Workers",
+     22.4587,
+     10
+    ],
+    [
+     "Adapted Physical Education Specialists",
+     21.9648,
+     19
+    ],
+    [
+     "Clinical Neuropsychologists",
+     21.8309,
+     16
+    ],
+    [
+     "Broadcast Announcers and Radio Disc Jockeys",
+     21.7237,
+     19
+    ],
+    [
+     "Directors, Religious Activities and Education",
+     21.711,
+     17
+    ],
+    [
+     "Coaches and Scouts",
+     21.6328,
+     16
+    ],
+    [
+     "Cooks, Private Household",
+     21.3646,
+     12
     ]
    ],
    "least_kept": [
@@ -508,11 +508,6 @@
      "Administrative Services Managers",
      0.0,
      5
-    ],
-    [
-     "Industrial Production Managers",
-     0.0,
-     11
     ],
     [
      "Wholesale and Retail Buyers, Except Farm Products",
@@ -525,11 +520,6 @@
      14
     ],
     [
-     "Counter and Rental Clerks",
-     0.0,
-     15
-    ],
-    [
      "Legal Secretaries and Administrative Assistants",
      0.0,
      10
@@ -540,9 +530,29 @@
      17
     ],
     [
+     "Office Clerks, General",
+     0.0,
+     12
+    ],
+    [
      "Electrical and Electronics Repairers, Commercial and Industrial Equipment",
      0.0,
      19
+    ],
+    [
+     "Water and Wastewater Treatment Plant and System Operators",
+     0.0,
+     8
+    ],
+    [
+     "Marketing Managers",
+     0.0,
+     12
+    ],
+    [
+     "Computer and Information Systems Managers",
+     0.0,
+     15
     ],
     [
      "Training and Development Managers",
@@ -553,510 +563,694 @@
      "Purchasing Managers",
      0.0,
      18
-    ],
-    [
-     "Purchasing Agents, Except Wholesale, Retail, and Farm Products",
-     0.0,
-     17
-    ],
-    [
-     "Computer Programmers",
-     0.0,
-     13
     ]
    ]
   },
-  "half_of_what_people_keep_is_in_this_pct_of_tasks": 7.7,
+  "half_of_what_people_keep_is_in_this_pct_of_tasks": 6.7361,
   "where_what_people_keep_lies": {
    "caring": {
-    "pct_of_all_kept": 26.7,
-    "pct_of_tasks": 8.9,
-    "people_keep_pct_of_it": 16.0
+    "pct_of_all_kept": 27.3515,
+    "pct_of_tasks": 8.8573,
+    "people_keep_pct_of_it": 14.3325
    },
    "young": {
-    "pct_of_all_kept": 25.4,
-    "pct_of_tasks": 7.4,
-    "people_keep_pct_of_it": 18.3
+    "pct_of_all_kept": 25.94,
+    "pct_of_tasks": 7.3685,
+    "people_keep_pct_of_it": 16.3394
    },
    "other named kinds": {
-    "pct_of_all_kept": 17.3,
-    "pct_of_tasks": 15.0,
-    "people_keep_pct_of_it": 6.1
+    "pct_of_all_kept": 16.8193,
+    "pct_of_tasks": 15.0369,
+    "people_keep_pct_of_it": 5.1915
    },
    "none of the 32 kinds": {
-    "pct_of_all_kept": 11.8,
-    "pct_of_tasks": 64.2,
-    "people_keep_pct_of_it": 1.0
+    "pct_of_all_kept": 9.5597,
+    "pct_of_tasks": 64.1659,
+    "people_keep_pct_of_it": 0.6915
    },
    "governing": {
-    "pct_of_all_kept": 6.6,
-    "pct_of_tasks": 2.0,
-    "people_keep_pct_of_it": 17.7
+    "pct_of_all_kept": 6.7526,
+    "pct_of_tasks": 1.9803,
+    "people_keep_pct_of_it": 15.8262
    },
    "art": {
-    "pct_of_all_kept": 4.8,
-    "pct_of_tasks": 1.3,
-    "people_keep_pct_of_it": 19.0
+    "pct_of_all_kept": 5.4364,
+    "pct_of_tasks": 1.3479,
+    "people_keep_pct_of_it": 18.7192
    },
    "performing": {
-    "pct_of_all_kept": 3.5,
-    "pct_of_tasks": 0.4,
-    "people_keep_pct_of_it": 45.2
+    "pct_of_all_kept": 3.8934,
+    "pct_of_tasks": 0.4011,
+    "people_keep_pct_of_it": 45.0495
    },
    "worship": {
-    "pct_of_all_kept": 3.0,
-    "pct_of_tasks": 0.6,
-    "people_keep_pct_of_it": 25.5
+    "pct_of_all_kept": 3.2665,
+    "pct_of_tasks": 0.618,
+    "people_keep_pct_of_it": 24.534
    },
    "sport": {
-    "pct_of_all_kept": 0.9,
-    "pct_of_tasks": 0.2,
-    "people_keep_pct_of_it": 20.9
+    "pct_of_all_kept": 0.9805,
+    "pct_of_tasks": 0.2241,
+    "people_keep_pct_of_it": 20.3105
    }
   },
   "seven_roles": {
-   "pct_of_all_kept": 70.9,
-   "pct_of_tasks": 20.8
+   "pct_of_all_kept": 73.6209,
+   "pct_of_tasks": 20.7972
   },
   "largest_other_kinds": [
    [
     "None of these",
-    11.8
+    9.5597
    ],
    [
     "Serving customers and guests in person",
-    3.6
+    3.812
    ],
    [
     "Hiring and supervising staff",
-    2.9
+    2.6289
    ],
    [
     "Advising clients on law, money, property or business",
-    2.2
+    2.1568
    ],
    [
     "Supervising students' or trainees' practice and research",
-    2.0
-   ],
-   [
-    "Policing, guarding and enforcing the law",
-    1.8
+    2.1462
    ],
    [
     "Scholarly research and publishing",
-    1.8
+    1.5196
    ],
    [
     "Hosting and entertaining a crowd",
-    1.3
+    1.4915
+   ],
+   [
+    "Policing, guarding and enforcing the law",
+    1.3513
    ]
   ]
  },
  "employment": {
-  "jobs with a figure": 909,
-  "employees in them": 152666310
+  "occupations with a figure": 909,
+  "jobs in them": 152666310
  },
- "tasks_with_onet_ratings": 13838,
- "sensitivity: machines take": {
-  "values 0, .10, .50, .90, 1": {
-   "2035": 52.5,
-   "2045": 96.1
+ "tasks_with_onet_ratings": 13836,
+ "task times": {
+  "Claude's estimate of its time": {
+   "tasks with an estimate": 13777,
+   "jobs with one for every task": 864,
+   "average change in a job's share": {
+    "2035": 3.9681,
+    "2045": 0.8163
+   },
+   "machines take in 2035": {
+    "Janitors and Cleaners, Except Maids and Housekeeping Cleaners": 23.9098,
+    "Cashiers": 58.9122,
+    "Customer Service Representatives": 81.9971
+   }
   },
-  "values 0, .25, .50, .75, 1": {
-   "2035": 45.8,
-   "2045": 92.0
-  },
-  "values 0, .05, .25, .75, 1 (low end of each band)": {
-   "2035": 66.9,
-   "2045": 97.9
-  },
-  "values 0, .25, .75, .95, 1 (high end of each band)": {
-   "2035": 37.0,
-   "2045": 91.7
-  },
-  "each score of none counted as 1% kept": {
-   "2035": 48.5,
-   "2045": 90.3
-  },
-  "each score of none counted as 2.5% kept": {
-   "2035": 45.8,
-   "2045": 84.0
-  },
-  "each score of none counted as 5% kept": {
-   "2035": 41.7,
-   "2045": 74.3
-  },
-  "gate set to none": {
-   "2035": 51.1,
-   "2045": 96.5
-  },
-  "gap set to none": {
-   "2035": 64.2,
-   "2045": 94.7
-  },
-  "trust set to none": {
-   "2035": 50.6,
-   "2045": 94.8
-  },
-  "friction set to none": {
-   "2035": 71.4,
-   "2045": 96.2
-  },
-  "price set to none": {
-   "2035": 52.2,
-   "2045": 96.3
-  },
-  "gap and friction set to none": {
-   "2035": 92.8,
-   "2045": 96.2
-  },
-  "friction and price set to none": {
-   "2035": 74.7,
-   "2045": 97.9
-  },
-  "gap one level lower wherever above none": {
-   "2035": 58.1,
-   "2045": 94.7
-  },
-  "gap one level higher wherever above none": {
-   "2035": 40.9,
-   "2045": 94.7
-  },
-  "friction one level lower wherever above none": {
-   "2035": 64.8,
-   "2045": 96.2
-  },
-  "friction one level higher wherever above none": {
-   "2035": 30.4,
-   "2045": 91.3
-  },
-  "each job counted once": {
-   "2035": 51.02,
-   "2045": 95.11
-  },
-  "each job weighted by its employment": {
-   "2035": 50.2,
-   "2045": 95.6
-  },
-  "tasks weighted by O*NET's importance, each job counted once": {
-   "2035": 51.0,
-   "2045": 95.1
-  },
-  "tasks weighted by O*NET's importance times relevance, each job counted once": {
-   "2035": 50.9,
-   "2045": 95.0
-  },
-  "tasks weighted by O*NET's frequency, each job counted once": {
-   "2035": 51.0,
-   "2045": 94.6
+  "an estimate of its time from O*NET's ratings": {
+   "tasks with an estimate": 13836,
+   "jobs with one for every task": 910,
+   "average change in a job's share": {
+    "2035": 1.3337,
+    "2045": 0.2916
+   },
+   "machines take in 2035": {
+    "Janitors and Cleaners, Except Maids and Housekeeping Cleaners": 29.7313,
+    "Cashiers": 62.8297,
+    "Customer Service Representatives": 88.9349
+   }
   }
  },
+ "sensitivity: machines take": {
+  "values 0, .10, .50, .90, 1": {
+   "2035": 52.8823,
+   "2045": 96.5909
+  },
+  "values 0, .25, .50, .75, 1": {
+   "2035": 46.135,
+   "2045": 92.996
+  },
+  "values 0, .05, .25, .75, 1 (low end of each band)": {
+   "2035": 67.1567,
+   "2045": 98.1564
+  },
+  "values 0, .25, .75, .95, 1 (high end of each band)": {
+   "2035": 37.3177,
+   "2045": 92.7338
+  },
+  "each score of none counted as 1% kept": {
+   "2035": 48.774,
+   "2045": 90.8908
+  },
+  "each score of none counted as 2.5% kept": {
+   "2035": 46.1423,
+   "2045": 84.5056
+  },
+  "each score of none counted as 5% kept": {
+   "2035": 42.003,
+   "2045": 74.6677
+  },
+  "gate set to none": {
+   "2035": 51.4266,
+   "2045": 97.02
+  },
+  "gap set to none": {
+   "2035": 64.6657,
+   "2045": 95.3624
+  },
+  "trust set to none": {
+   "2035": 50.928,
+   "2045": 95.4531
+  },
+  "friction set to none": {
+   "2035": 71.6306,
+   "2045": 96.4633
+  },
+  "price set to none": {
+   "2035": 52.5361,
+   "2045": 96.9202
+  },
+  "gap and friction set to none": {
+   "2035": 93.0028,
+   "2045": 96.467
+  },
+  "friction and price set to none": {
+   "2035": 74.8245,
+   "2045": 98.0834
+  },
+  "gap one level lower wherever above none": {
+   "2035": 58.4505,
+   "2045": 95.3624
+  },
+  "gap one level higher wherever above none": {
+   "2035": 41.2862,
+   "2045": 95.35
+  },
+  "friction one level lower wherever above none": {
+   "2035": 65.1144,
+   "2045": 96.4624
+  },
+  "friction one level higher wherever above none": {
+   "2035": 30.489,
+   "2045": 92.7862
+  },
+  "a rule and inertia together at a small slice keep two of them": {
+   "2035": 49.8292,
+   "2045": 95.3587
+  },
+  "each job counted once": {
+   "2035": 51.3068,
+   "2045": 95.6835
+  },
+  "each job weighted by its employment": {
+   "2035": 50.4693,
+   "2045": 96.1451
+  },
+  "tasks weighted by O*NET's importance, each job counted once": {
+   "2035": 51.2633,
+   "2045": 95.6407
+  },
+  "tasks weighted by O*NET's importance times relevance, each job counted once": {
+   "2035": 51.2366,
+   "2045": 95.6168
+  },
+  "tasks weighted by O*NET's frequency times relevance, each job counted once": {
+   "2035": 51.3247,
+   "2045": 95.2435
+  },
+  "tasks weighted by O*NET's frequency, each job counted once": {
+   "2035": 51.3589,
+   "2045": 95.2631
+  },
+  "each task weighted by Claude's estimate of its time, each job counted once": {
+   "2035": 49.4506,
+   "2045": 95.1209
+  },
+  "each task weighted by Claude's estimate of its time, each job weighted by its employment": {
+   "2035": 48.063,
+   "2045": 95.455
+  },
+  "each task weighted by an estimate of its time from O*NET's ratings, each job counted once": {
+   "2035": 51.3302,
+   "2045": 95.5034
+  },
+  "each task weighted by an estimate of its time from O*NET's ratings, each job weighted by its employment": {
+   "2035": 50.4787,
+   "2045": 95.9693
+  }
+ },
+ "a step set to none in 2035: tasks that pass their share for 2045, and the average if none could": {
+  "gap": [
+   61,
+   64.6156
+  ],
+  "friction": [
+   189,
+   71.5147
+  ],
+  "gap and friction": [
+   620,
+   92.5832
+  ]
+ },
+ "tasks in 2045 with friction above a small slice, by model": {
+  "fable": [
+   "T06158",
+   "T05578"
+  ],
+  "astra": []
+ },
+ "tasks in 2045 with the gap above none, by model": {
+  "fable": [
+   "T01323",
+   "T10598",
+   "T11283",
+   "T11233",
+   "T09293",
+   "T05469",
+   "T11867"
+  ],
+  "astra": []
+ },
  "order at the two dates, rank correlation": {
-  "tasks": 0.44,
-  "jobs": 0.37,
-  "occupation groups": 0.14
+  "tasks": 0.4267,
+  "jobs": 0.3612,
+  "occupation groups": 0.1101
  },
  "groups": {
   "11": {
-   "tasks": 931,
-   "2035": 59.7,
-   "2045": 96.6,
-   "gap_2035": 13.1,
-   "friction_2035": 24.0
+   "tasks": 932,
+   "2035": 59.9066,
+   "2045": 97.3328,
+   "gap_2035": 13.007,
+   "friction_2035": 24.119
   },
   "13": {
    "tasks": 707,
-   "2035": 71.1,
-   "2045": 97.7,
-   "gap_2035": 10.5,
-   "friction_2035": 14.6
+   "2035": 71.3142,
+   "2045": 98.1837,
+   "gap_2035": 10.2739,
+   "friction_2035": 14.8098
   },
   "15": {
    "tasks": 671,
-   "2035": 80.8,
-   "2045": 99.6,
-   "gap_2035": 7.7,
-   "friction_2035": 11.0
+   "2035": 80.8713,
+   "2045": 99.6345,
+   "gap_2035": 7.5529,
+   "friction_2035": 10.985
   },
   "17": {
    "tasks": 928,
-   "2035": 68.5,
-   "2045": 99.3,
-   "gap_2035": 13.2,
-   "friction_2035": 17.7
+   "2035": 68.6685,
+   "2045": 99.6121,
+   "gap_2035": 12.9432,
+   "friction_2035": 17.6808
   },
   "19": {
    "tasks": 947,
-   "2035": 60.9,
-   "2045": 95.9,
-   "gap_2035": 13.3,
-   "friction_2035": 21.9
+   "2035": 61.5354,
+   "2045": 96.6982,
+   "gap_2035": 13.0079,
+   "friction_2035": 21.8059
   },
   "21": {
    "tasks": 233,
-   "2035": 35.6,
-   "2045": 79.8,
-   "gap_2035": 11.6,
-   "friction_2035": 32.3
+   "2035": 37.4209,
+   "2045": 81.6983,
+   "gap_2035": 11.4372,
+   "friction_2035": 31.629
   },
   "23": {
    "tasks": 85,
-   "2035": 50.9,
-   "2045": 92.8,
-   "gap_2035": 3.2,
-   "friction_2035": 33.3
+   "2035": 51.1289,
+   "2045": 93.1088,
+   "gap_2035": 3.2941,
+   "friction_2035": 33.7644
   },
   "25": {
    "tasks": 1278,
-   "2035": 38.4,
-   "2045": 83.6,
-   "gap_2035": 12.5,
-   "friction_2035": 33.7
+   "2035": 39.9261,
+   "2045": 85.4858,
+   "gap_2035": 12.6081,
+   "friction_2035": 32.498
   },
   "27": {
-   "tasks": 528,
-   "2035": 57.5,
-   "2045": 84.9,
-   "gap_2035": 12.6,
-   "friction_2035": 12.8
+   "tasks": 526,
+   "2035": 57.4772,
+   "2045": 85.0601,
+   "gap_2035": 12.5485,
+   "friction_2035": 12.9888
   },
   "29": {
    "tasks": 1409,
-   "2035": 29.0,
-   "2045": 87.7,
-   "gap_2035": 27.9,
-   "friction_2035": 34.9
+   "2035": 29.2115,
+   "2045": 89.1997,
+   "gap_2035": 28.2696,
+   "friction_2035": 34.6196
   },
   "31": {
    "tasks": 281,
-   "2035": 34.3,
-   "2045": 93.2,
-   "gap_2035": 42.3,
-   "friction_2035": 18.4
+   "2035": 35.1857,
+   "2045": 94.368,
+   "gap_2035": 41.7544,
+   "friction_2035": 18.2175
   },
   "33": {
    "tasks": 434,
-   "2035": 40.3,
-   "2045": 95.8,
-   "gap_2035": 27.1,
-   "friction_2035": 29.2
+   "2035": 40.9846,
+   "2045": 97.1858,
+   "gap_2035": 27.483,
+   "friction_2035": 28.1533
   },
   "35": {
    "tasks": 244,
-   "2035": 32.4,
-   "2045": 96.3,
-   "gap_2035": 41.0,
-   "friction_2035": 22.0
+   "2035": 32.6175,
+   "2045": 96.6747,
+   "gap_2035": 40.2664,
+   "friction_2035": 22.9864
   },
   "37": {
    "tasks": 110,
-   "2035": 34.9,
-   "2045": 99.5,
-   "gap_2035": 39.2,
-   "friction_2035": 25.1
+   "2035": 35.2404,
+   "2045": 99.7273,
+   "gap_2035": 39.3909,
+   "friction_2035": 24.787
   },
   "39": {
-   "tasks": 429,
-   "2035": 36.0,
-   "2045": 90.4,
-   "gap_2035": 34.6,
-   "friction_2035": 17.4
+   "tasks": 428,
+   "2035": 36.2541,
+   "2045": 90.8908,
+   "gap_2035": 34.8362,
+   "friction_2035": 17.5617
   },
   "41": {
    "tasks": 293,
-   "2035": 64.6,
-   "2045": 97.3,
-   "gap_2035": 15.1,
-   "friction_2035": 13.5
+   "2035": 65.1456,
+   "2045": 97.5337,
+   "gap_2035": 15.3763,
+   "friction_2035": 12.965
   },
   "43": {
    "tasks": 605,
-   "2035": 77.0,
-   "2045": 99.1,
-   "gap_2035": 8.6,
-   "friction_2035": 12.4
+   "2035": 76.878,
+   "2045": 99.4192,
+   "gap_2035": 8.4535,
+   "friction_2035": 12.6013
   },
   "45": {
    "tasks": 120,
-   "2035": 38.6,
-   "2045": 99.8,
-   "gap_2035": 40.3,
-   "friction_2035": 20.8
+   "2035": 38.3228,
+   "2045": 99.8125,
+   "gap_2035": 40.9906,
+   "friction_2035": 20.3397
   },
   "47": {
    "tasks": 865,
-   "2035": 31.6,
-   "2045": 99.8,
-   "gap_2035": 52.8,
-   "friction_2035": 15.4
+   "2035": 31.6983,
+   "2045": 99.8353,
+   "gap_2035": 52.5767,
+   "friction_2035": 15.4807
   },
   "49": {
    "tasks": 780,
-   "2035": 30.2,
-   "2045": 99.6,
-   "gap_2035": 59.8,
-   "friction_2035": 9.4
+   "2035": 30.3348,
+   "2045": 99.7692,
+   "gap_2035": 59.6843,
+   "friction_2035": 9.4041
   },
   "51": {
    "tasks": 1353,
-   "2035": 57.6,
-   "2045": 99.2,
-   "gap_2035": 16.1,
-   "friction_2035": 25.8
+   "2035": 57.467,
+   "2045": 99.3269,
+   "gap_2035": 16.1314,
+   "friction_2035": 25.9082
   },
   "53": {
    "tasks": 607,
-   "2035": 45.8,
-   "2045": 99.2,
-   "gap_2035": 18.5,
-   "friction_2035": 34.9
+   "2035": 46.0349,
+   "2045": 99.3964,
+   "gap_2035": 18.9541,
+   "friction_2035": 34.248
+  }
+ },
+ "what people keep in the average task in 2045": {
+  "none counted as 0%": {
+   "sport": 20.3105,
+   "performing": 45.0495,
+   "worship": 24.534,
+   "art": 18.7192,
+   "young": 16.3394,
+   "caring": 14.3325,
+   "governing": 15.8262,
+   "other named kinds": 5.1915,
+   "none of the 32 kinds": 0.6915,
+   "the seven roles": 16.43,
+   "all other tasks": 1.5458,
+   "the seven roles' part of what people keep": 73.6209
+  },
+  "none counted as 1%": {
+   "sport": 23.6856,
+   "performing": 47.3066,
+   "worship": 27.7515,
+   "art": 22.2083,
+   "young": 19.697,
+   "caring": 17.8052,
+   "governing": 19.3153,
+   "other named kinds": 9.5856,
+   "none of the 32 kinds": 5.522,
+   "the seven roles": 19.8325,
+   "all other tasks": 6.2935,
+   "the seven roles' part of what people keep": 45.2795
+  },
+  "none counted as 2.5%": {
+   "sport": 28.5328,
+   "performing": 50.5552,
+   "worship": 32.3715,
+   "art": 27.2185,
+   "young": 24.5283,
+   "caring": 22.8044,
+   "governing": 24.3364,
+   "other named kinds": 15.8698,
+   "none of the 32 kinds": 12.4136,
+   "the seven roles": 24.7284,
+   "all other tasks": 13.0698,
+   "the seven roles' part of what people keep": 33.1913
+  },
+  "none counted as 5%": {
+   "sport": 36.0616,
+   "performing": 55.6193,
+   "worship": 39.5455,
+   "art": 34.9981,
+   "young": 32.0563,
+   "caring": 30.5986,
+   "governing": 32.1606,
+   "other named kinds": 25.5636,
+   "none of the 32 kinds": 23.0016,
+   "the seven roles": 32.3562,
+   "all other tasks": 23.488,
+   "the seven roles' part of what people keep": 26.5636
+  },
+  "fable alone": {
+   "sport": 25.7944,
+   "performing": 53.5788,
+   "worship": 30.2222,
+   "art": 21.6924,
+   "young": 18.1406,
+   "caring": 14.7142,
+   "governing": 19.2477,
+   "other named kinds": 6.162,
+   "none of the 32 kinds": 0.7971,
+   "the seven roles": 18.1419,
+   "all other tasks": 1.8156,
+   "the seven roles' part of what people keep": 72.404
+  },
+  "astra alone": {
+   "sport": 14.8266,
+   "performing": 36.5203,
+   "worship": 18.8458,
+   "art": 15.746,
+   "young": 14.5381,
+   "caring": 13.9508,
+   "governing": 12.4047,
+   "other named kinds": 4.221,
+   "none of the 32 kinds": 0.5859,
+   "the seven roles": 14.7182,
+   "all other tasks": 1.276,
+   "the seven roles' part of what people keep": 75.1785
+  },
+  "each job counted once": {
+   "sport": 28.1285,
+   "performing": 55.948,
+   "worship": 25.1292,
+   "art": 19.4272,
+   "young": 15.2348,
+   "caring": 14.1996,
+   "governing": 16.3398,
+   "other named kinds": 4.9835,
+   "none of the 32 kinds": 0.631,
+   "the seven roles": 17.1663,
+   "all other tasks": 1.4308,
+   "the seven roles' part of what people keep": 72.9321
+  },
+  "each job weighted by its employment": {
+   "sport": 19.2553,
+   "performing": 50.1973,
+   "worship": 31.9756,
+   "art": 12.2298,
+   "young": 17.6346,
+   "caring": 14.4627,
+   "governing": 13.6551,
+   "other named kinds": 4.7278,
+   "none of the 32 kinds": 0.5155,
+   "the seven roles": 15.8703,
+   "all other tasks": 1.5676,
+   "the seven roles' part of what people keep": 65.8372
   }
  },
  "agreement": {
   "2035": {
-   "same_share_pct": 45.8,
-   "30_or_more_apart": 923,
-   "30_or_more_apart_pct": 6.7,
-   "within_15_pct": 79.8,
-   "mean_points_apart": 8.8,
-   "correlation_of_shares": 0.891,
-   "correlation_by_job": 0.961
+   "same_share_pct": 46.8416,
+   "30_or_more_apart": 895,
+   "30_or_more_apart_pct": 6.4686,
+   "within_15_pct": 80.4351,
+   "mean_points_apart": 8.6275,
+   "correlation_of_shares": 0.893,
+   "correlation_by_job": 0.9635
   },
   "2045": {
-   "same_share_pct": 84.0,
-   "30_or_more_apart": 116,
-   "30_or_more_apart_pct": 0.8,
-   "within_15_pct": 97.6,
-   "mean_points_apart": 2.7,
-   "correlation_of_shares": 0.828,
-   "correlation_by_job": 0.959
+   "same_share_pct": 87.4386,
+   "30_or_more_apart": 97,
+   "30_or_more_apart_pct": 0.7011,
+   "within_15_pct": 98.3015,
+   "mean_points_apart": 2.097,
+   "correlation_of_shares": 0.8358,
+   "correlation_by_job": 0.9569
   }
  },
  "friction in 2035 by the kind the model gave, pct": {
   "fable": {
-   "inertia": 45.7,
-   "both": 40.7,
-   "rule": 13.5
+   "inertia": 49.4958,
+   "both": 35.3115,
+   "rule": 15.1927
   },
   "astra": {
-   "inertia": 55.2,
-   "both": 40.5,
-   "rule": 4.3
+   "inertia": 54.0683,
+   "both": 42.4399,
+   "rule": 3.4918
   }
  },
  "gap in 2035 by the words of the reason, pct": {
   "fable": {
-   "physical": 84.6,
-   "learning or counterparts": 9.6,
-   "both or neither": 5.8
+   "physical": 84.95,
+   "learning or counterparts": 9.5875,
+   "both or neither": 5.4626
   },
   "astra": {
-   "physical": 73.8,
-   "learning or counterparts": 16.6,
-   "both or neither": 9.6
+   "physical": 73.6335,
+   "learning or counterparts": 17.2417,
+   "both or neither": 9.1248
   }
  },
  "friction in 2045, pct in": {
-  "health care": 58.7,
-  "education": 17.5
- },
- "machines take in 2045 before the rule on inertia": {
-  "fable": 92.92,
-  "astra": 95.6,
-  "both": 94.26
+  "health care": 66.2032,
+  "education": 16.3634
  },
  "kappa": {
   "2035": {
-   "gate": 0.786,
+   "gate": 0.763,
    "gap": 0.873,
-   "trust": 0.729,
-   "friction": 0.713,
-   "price": 0.741
+   "trust": 0.7179,
+   "friction": 0.7219,
+   "price": 0.7472
   },
   "2045": {
-   "gate": 0.791,
+   "gate": 0.7722,
    "gap": 0.0,
-   "trust": 0.321,
-   "friction": 0.667,
-   "price": 0.707
+   "trust": 0.2645,
+   "friction": 0.7866,
+   "price": 0.7181
   }
  },
  "kappa with linear weights": {
   "2035": {
-   "gate": 0.711,
-   "gap": 0.758,
-   "trust": 0.729,
-   "friction": 0.653,
-   "price": 0.658
+   "gate": 0.6859,
+   "gap": 0.7602,
+   "trust": 0.7179,
+   "friction": 0.6627,
+   "price": 0.6637
   },
   "2045": {
-   "gate": 0.717,
+   "gate": 0.6962,
    "gap": 0.0,
-   "trust": 0.321,
-   "friction": 0.668,
-   "price": 0.705
+   "trust": 0.2645,
+   "friction": 0.7882,
+   "price": 0.7161
   }
  },
  "tasks with trust above none in 2045": {
-  "by both models": 50,
-  "by either model": 255
+  "by both models": 27,
+  "by either model": 174
  },
  "the two models name the same kind of buyer, pct of tasks": {
-  "2035": 89.7,
-  "2045": 89.7
+  "2035": 89.6068,
+  "2045": 89.6068
  },
  "share of what people keep by step, over all orders of the steps, lowest and highest": {
   "2035": {
    "gate": [
-    1.8,
-    4.1
+    1.6883,
+    3.8041
    ],
    "gap": [
-    28.1,
-    45.1
+    28.4839,
+    45.4025
    ],
    "trust": [
-    0.7,
-    3.0
+    0.6792,
+    2.9513
    ],
    "friction": [
-    42.6,
-    64.0
+    42.5808,
+    63.8288
    ],
    "price": [
-    4.0,
-    8.7
+    3.9338,
+    8.5675
    ],
    "gap and friction together": [
-    85.5,
-    93.1
+    85.8378,
+    93.2489
    ]
   },
   "2045": {
    "gate": [
-    33.5,
-    37.0
+    35.7944,
+    38.977
    ],
    "gap": [
-    0.1,
-    0.1
+    0.08,
+    0.0818
    ],
    "trust": [
-    2.6,
-    3.1
+    2.0347,
+    2.3475
    ],
    "friction": [
-    27.8,
-    30.2
+    23.7999,
+    25.655
    ],
    "price": [
-    30.8,
-    34.9
+    33.6446,
+    37.665
    ],
    "gap and friction together": [
-    27.9,
-    30.3
+    23.8799,
+    25.7368
    ]
   }
  }
