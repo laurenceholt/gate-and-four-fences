@@ -121,16 +121,21 @@ job = collections.defaultdict(list)
 for r in rows:
     job[r["occupation"]].append(1 - avg(r, "2045")[-1])
 t, y, log2 = [], 0, {}
+bars = {}
 for role, jobs in ROLES:
-    y += 9
-    t.append(text(0, y, e(role, quote=False), 7.6, weight=700))
-    y += 2.4
     for words, names in jobs:
         names = [j for j in job if j.startswith(names)] if isinstance(names, str) else names
         v = [x for j in names for x in job[j]]
         assert v, words
         m = round(st.mean(v), 9)                             # so that the last digit does not depend on the order of the sum
-        log2[words] = {"role": role, "jobs": names, "tasks": len(v), "people keep": round(100 * m, 1)}
+        bars.setdefault(role, []).append((m, words, names, len(v)))
+    bars[role].sort(key=lambda b: -b[0])                     # the jobs of a role run from the longest bar to the shortest
+for role in sorted(bars, key=lambda r: -bars[r][0][0]):      # and the roles from the one with the longest bar down
+    y += 9
+    t.append(text(0, y, e(role, quote=False), 7.6, weight=700))
+    y += 2.4
+    for m, words, names, many in bars[role]:
+        log2[words] = {"role": role, "jobs": names, "tasks": many, "people keep": round(100 * m, 1)}
         t.append(text(LX, y + 7.1, e(words), 7.3) + f'<rect x="{BX}" y="{y + 1.4:.2f}" width="{BW * m:.2f}" height="6.6" fill="{GO}"/>' + text(BX + BW * m + 3, y + 7.1, pct(m) + "%", 7.3))
         y += 9.4
     y += 2.2

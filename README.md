@@ -18,7 +18,7 @@ The paper is here as a [PDF](paper/paper.pdf) and as a [plain page](paper/paper.
 | Share of the work in the average US job that passes to machines | 50% | 96% |
 | What holds most of the rest for people | The capability gap and friction | The gate, price, and friction |
 
-Seven roles stand out at the second date: playing sport; performing; leading worship; making art and craft; raising the young, teaching, and coaching; caring for others; and taking part in governing and community life. People keep about 16% of the work in the average task of these roles, and 2% elsewhere. Each of the seven stays above the other kinds of work, taken together, in all the tests that [Appendix C](appendix-c-scores/README.md#the-seven-roles) puts them to.
+At the second date, nearly three-quarters of the 5% that people keep lies in seven roles: performing; playing sport; leading worship; making art and craft; raising the young, teaching, and coaching; caring for others; and taking part in governing and community life. People keep a larger share of the work in each of the seven than in the other kinds of work, taken together, in all the tests that [Appendix C](appendix-c-scores/README.md#the-seven-roles) puts them to.
 
 The years are assumptions, and either may be wrong. A reader who expects a milestone in another year can move the date and keep the share, if the same assumptions hold.
 

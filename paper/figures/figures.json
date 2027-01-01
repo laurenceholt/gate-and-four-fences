@@ -339,22 +339,6 @@
   }
  },
  "figure 2": {
-  "Athletes": {
-   "role": "Playing sport and games",
-   "jobs": [
-    "Athletes and Sports Competitors"
-   ],
-   "tasks": 5,
-   "people keep": 68.5
-  },
-  "Coaches": {
-   "role": "Playing sport and games",
-   "jobs": [
-    "Coaches and Scouts"
-   ],
-   "tasks": 16,
-   "people keep": 21.6
-  },
   "Dancers": {
    "role": "Performing and directing live shows",
    "jobs": [
@@ -378,6 +362,22 @@
    ],
    "tasks": 9,
    "people keep": 64.6
+  },
+  "Athletes": {
+   "role": "Playing sport and games",
+   "jobs": [
+    "Athletes and Sports Competitors"
+   ],
+   "tasks": 5,
+   "people keep": 68.5
+  },
+  "Coaches": {
+   "role": "Playing sport and games",
+   "jobs": [
+    "Coaches and Scouts"
+   ],
+   "tasks": 16,
+   "people keep": 21.6
   },
   "Clergy": {
    "role": "Leading worship and ceremonies",
@@ -455,14 +455,6 @@
    "tasks": 11,
    "people keep": 18.2
   },
-  "Registered nurses": {
-   "role": "Caring for the old, the sick, and the troubled",
-   "jobs": [
-    "Registered Nurses"
-   ],
-   "tasks": 15,
-   "people keep": 16.8
-  },
   "Home health aides": {
    "role": "Caring for the old, the sick, and the troubled",
    "jobs": [
@@ -470,6 +462,14 @@
    ],
    "tasks": 12,
    "people keep": 16.9
+  },
+  "Registered nurses": {
+   "role": "Caring for the old, the sick, and the troubled",
+   "jobs": [
+    "Registered Nurses"
+   ],
+   "tasks": 15,
+   "people keep": 16.8
   },
   "Judges": {
    "role": "Governing, justice, and community",
