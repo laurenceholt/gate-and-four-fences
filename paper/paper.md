@@ -74,7 +74,7 @@ Two fences do nearly all the holding in 2035. Taken in order, the capability gap
 
 By 2045 the gap has effectively closed, as the rules assume. The gate accounts for 39% of what people still keep, price for 34%, and friction for 25%. So nearly three-quarters of it is work that a buyer wants a person to do.
 
-Seven roles stand out in 2045 (Figure 2). To find them, AI models drew up 32 kinds of work from tasks that stay at least partly with people, and sorted every task into the kinds without seeing its score. We then grouped 23 of the kinds into roles (Appendix C). People keep between 14 and 45% of the work in the average task of each role, against 5% in the other nine kinds taken together and 1% in tasks that fit none of the 32. The seven roles hold 74% of what people keep, with 21% of the tasks.
+Seven roles stand out in 2045 (Fig. 2). To find them, AI models drew up 32 kinds of work from tasks that stay at least partly with people, and sorted every task into the kinds without seeing its score. We then grouped 23 of the kinds into roles (Appendix C). People keep between 14 and 45% of the work in the average task of each role, against 5% in the other nine kinds taken together and 1% in tasks that fit none of the 32. The seven roles hold 74% of what people keep, with 21% of the tasks.
 
 The roles that people keep most strongly are small. Performance, sport, worship, and art together account for 14% of what people keep. Raising the young, teaching, and coaching account for 26% and caring for others for 27%, although machines take more than four-fifths of that work.
 
